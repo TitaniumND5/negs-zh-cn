@@ -1,0 +1,6661 @@
+{
+ "meta": {
+  "label": "windows-ui",
+  "platform": "Windows-10-10.0.19041-SP0",
+  "python": "3.9.2",
+  "cpu": "AMD Ryzen 5 3600 6-Core Processor",
+  "cpu_count": 12,
+  "threads": "all",
+  "git_rev": "dd870f01539246cc5236dc165e29e93ec0481626",
+  "git_dirty_hash": null,
+  "cargo_lock": "ca036cfd8ed5a1d7f71e835b4465127f65e27b97b888a630d8ca9fb6fbb158a2",
+  "rustc": "rustc 1.93.1 (01f6ddf75 2026-02-11)\nbinary: rustc\ncommit-hash: 01f6ddf7588f42ae2d7eb0a2f21d44e8e96674cf\ncommit-date: 2026-02-11\nhost: x86_64-pc-windows-msvc\nrelease: 1.93.1\nLLVM version: 21.1.8",
+  "binaries": {
+   "f64": {
+    "sha256": "1556baaaa98c4c25ea5de18baefbfaf87901ad1be9ff3ee8967bca4da20c5a05",
+    "arch": "x86_64"
+   },
+   "f32cpu": {
+    "sha256": "3a350456c1fd1a29caa77091012cd27852013744d8a4e9346a0ba22b926766b3",
+    "arch": "x86_64"
+   },
+   "gpu": {
+    "sha256": "3a350456c1fd1a29caa77091012cd27852013744d8a4e9346a0ba22b926766b3",
+    "arch": "x86_64"
+   }
+  },
+  "data_dir": "6400e4b53a5841585677dd25d5d56bdedce29ede2302f77ef8e4cdde1b65fc5e",
+  "presets_dir": "4c9fa55e767c217b46fbb34d26ed1409229c2dc4cf2e78c77dc66e938ce831b6"
+ },
+ "inputs": {
+  "photo_7858115920": "7a2fdb5a5ea112f2e379957e581b9c0f7d91b97b4fae25c8f14944e628094873",
+  "photo_DSC_4985": "3d8583be77dc25d89246ef294c514d0171380874a95b5cc5abc7dd64f4be8b7c",
+  "photo_DSC_4990": "2c557fd848bd43a10fd3cef811485c922be56c742b7b2dc8c6378222958972c7",
+  "photo_DSC_4997": "e9c57ff94f9f459bc7ddccf0692d20f45dd00086c1c31386190317b8468f563c",
+  "photo_DSC_5003": "36463c26944a81b62181cb39f6935bfdc08807d4226e27fbce02f55e33214365",
+  "photo_DSC_5009": "dab56be9624532b44eaf3505bcdd5df66a0e5150d4c0b1d21135982c2e61dbc0",
+  "synth_edges": "44413d95af4ae18cb4147ad0d9124a237bd2f5dc89f6a0dcfd6e89fa7986e70f",
+  "synth_gamut": "86dabdb3058aab0751852db1d12c0cb01c86a40e0fe22cc803d17c1ce6006e05",
+  "synth_noise": "28698e3f8e8c4b3b606547bcd3f596f4346ef54385f81c1ca9510bbe4504aae4",
+  "synth_ramp": "69fefa3b0123178d3550e14ec5bcfb399487808df4934a0b4ee12a09c45ebe57"
+ },
+ "presets": {
+  "boost": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "halation": {
+     "boost_ev": 1.0,
+     "boost_range": 0.3,
+     "protect_ev": 3.0
+    }
+   }
+  },
+  "colour": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "grain": {
+     "active": false
+    },
+    "halation": {
+     "active": false
+    },
+    "dir_couplers": {
+     "active": false
+    },
+    "glare": {
+     "active": false
+    }
+   },
+   "print_render": {
+    "glare": {
+     "active": false
+    }
+   }
+  },
+  "default": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   }
+  },
+  "det": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "grain": {
+     "active": false
+    },
+    "glare": {
+     "active": false
+    }
+   },
+   "print_render": {
+    "glare": {
+     "active": false
+    }
+   }
+  },
+  "diff_bpm": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "camera": {
+    "diffusion_filter": {
+     "active": true,
+     "filter_family": "black_pro_mist",
+     "strength": 0.5
+    }
+   }
+  },
+  "diff_cinebloom": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "camera": {
+    "diffusion_filter": {
+     "active": true,
+     "filter_family": "cinebloom",
+     "strength": 1.5,
+     "spatial_scale": 2.0,
+     "bloom_size": 2.0
+    }
+   }
+  },
+  "diff_enlarger": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "enlarger": {
+    "diffusion_filter": {
+     "active": true,
+     "filter_family": "pro_mist",
+     "strength": 0.7
+    }
+   }
+  },
+  "diff_glimmer": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "camera": {
+    "diffusion_filter": {
+     "active": true,
+     "filter_family": "glimmerglass",
+     "strength": 1.0,
+     "halo_warmth": 0.5
+    }
+   }
+  },
+  "dir_wide": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "dir_couplers": {
+     "amount": 1.5,
+     "diffusion_size_um": 60.0,
+     "diffusion_tail_um": 400.0,
+     "diffusion_tail_weight": 0.4
+    }
+   }
+  },
+  "grain_off": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "grain": {
+     "active": false
+    },
+    "halation": {
+     "active": false
+    },
+    "dir_couplers": {
+     "active": false
+    },
+    "glare": {
+     "active": false
+    }
+   },
+   "print_render": {
+    "glare": {
+     "active": false
+    }
+   }
+  },
+  "grain_off_coarse": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "grain": {
+     "active": false,
+     "rms_granularity": [
+      20.0,
+      20.0,
+      30.0
+     ]
+    },
+    "halation": {
+     "active": false
+    },
+    "dir_couplers": {
+     "active": false
+    },
+    "glare": {
+     "active": false
+    }
+   },
+   "print_render": {
+    "glare": {
+     "active": false
+    }
+   }
+  },
+  "grain_on": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "halation": {
+     "active": false
+    },
+    "dir_couplers": {
+     "active": false
+    },
+    "glare": {
+     "active": false
+    }
+   },
+   "print_render": {
+    "glare": {
+     "active": false
+    }
+   }
+  },
+  "grain_on_coarse": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "halation": {
+     "active": false
+    },
+    "dir_couplers": {
+     "active": false
+    },
+    "glare": {
+     "active": false
+    },
+    "grain": {
+     "rms_granularity": [
+      20.0,
+      20.0,
+      30.0
+     ]
+    }
+   },
+   "print_render": {
+    "glare": {
+     "active": false
+    }
+   }
+  },
+  "halation_big": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "film_render": {
+    "halation": {
+     "halation_amount": 2.0,
+     "halation_spatial_scale": 3.0,
+     "scatter_amount": 1.5,
+     "scatter_spatial_scale": 2.5,
+     "halation_n_bounces": 5,
+     "halation_bounce_decay": 0.7,
+     "halation_first_sigma_um": [
+      50.0,
+      65.0,
+      90.0
+     ],
+     "halation_strength": [
+      0.05,
+      0.03,
+      0.01
+     ]
+    }
+   }
+  },
+  "lens_cam_large": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "camera": {
+    "lens_blur_um": 40.0
+   }
+  },
+  "lens_cam_small": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "camera": {
+    "lens_blur_um": 10.0
+   }
+  },
+  "lens_scan_large": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "scanner": {
+    "lens_blur": 4.0
+   }
+  },
+  "lens_scan_small": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "scanner": {
+    "lens_blur": 1.5
+   }
+  },
+  "morph": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "print_render": {
+    "density_curves_morph": {
+     "active": true,
+     "gamma_factor": 1.2,
+     "gamma_factor_fast": 0.9,
+     "gamma_factor_red": 0.9,
+     "gamma_factor_blue": 1.1,
+     "developer_exhaustion": 0.3
+    }
+   }
+  },
+  "preflash": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "enlarger": {
+    "preflash_exposure": 0.2,
+    "preflash_m_filter_shift": 10.0,
+    "preflash_y_filter_shift": -5.0
+   }
+  },
+  "unsharp_iir": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "scanner": {
+    "unsharp_mask": [
+     3.0,
+     1.0
+    ]
+   }
+  },
+  "unsharp_strong": {
+   "io": {
+    "input_color_space": "sRGB",
+    "input_cctf_decoding": false
+   },
+   "scanner": {
+    "unsharp_mask": [
+     2.5,
+     1.2
+    ]
+   }
+  }
+ },
+ "cases": {
+  "photo_7858115920__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "photo_7858115920",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "c2daf0f82dd8100255b387c67c123454290efe1a3cf8140ff78b6ea530f60785",
+     "tiff": "4c40fa47f25f01ecc72128f024ae2941c5ac8c752029119ca501ee316b0911e2",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "d3056076f40cebb731dac4b72d25982b4bd7fb12097ebfd3df0961d727881c3a",
+     "tiff": "83d87facc3a01c404d95032d1e49e1fa2f20413ee3dbe82c72d4eda171a2e218",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "5499d9dae0fa57dda34efa344f2198dff6b4b63b8bf3fb1cd28eb2ac4aaee6d6",
+     "tiff": "8f48c1659df6bf4d880fa394a4221753ab13ac4a1c690102c3cb3e1aff24f5f0",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "photo_7858115920",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "a8086ab7ade36b6e298ce028cbfc82feff578b61f21b16b3e094309c54f9bda8",
+     "tiff": "04515c178574891aa69f9f0fff7ae41db566175e0f3b6006bb3fd6c97e480fec",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "17ea6e791d7a0d39a4cc3155801eaed9e2f859cd43df523bae69f35d331c586f",
+     "tiff": "197ceb9e527ead9fb2c0792ba56618317afdb9373a2b30b7756ef7ed7ed8bd23",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__fujifilm_velvia_100__scan__default": {
+   "input": "photo_7858115920",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "ecc99912d68d749bd06cf7d0bb906c2d9ac50e7e4368994dc52af83794e9b926",
+     "tiff": "72c21f8bce1443c1ebe9b54ae8b47429b39ccf4779de81fccd80a697bc0a706e",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "1f76c0b8623834a4bb074838fcdbe19bdea6518351cb87fdac9cdfbf9c90b00d",
+     "tiff": "7934b66829cbb35d15f86692f33ecaabeee97cd45cae5cdeba2fff97595f0696",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "e8100e6f0d257ed5bf2ea4c89b1b321374b965d655c4f955cbb89d5bb531c4cc",
+     "tiff": "561659117a1c2883387b4b0c069feeac5bcf63f5379711551ab20cb533342c2f",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__fujifilm_velvia_100__scan__det": {
+   "input": "photo_7858115920",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "0535129b18d35b5043853b650c0217511cd3be910c4b3958500cc237d2d926c3",
+     "tiff": "59d245adbf7048c48eb25d3de59a62f82ae74d96b917323eb9d9880d6adce9cd",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "9df75166621a1897194878f63b2f1106434d49466643a4b809d7589350daf29c",
+     "tiff": "d3e9258ac734893c2e6264d1aa8b68c735c672867a76f7a8cd5ae6d9b088a130",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_doublex__kodak_2302__default": {
+   "input": "photo_7858115920",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "f7a6869dfbc1bba8909efefab1dae64d442e4303eb305479b1ba8600b31d04e0",
+     "tiff": "6133b9a696d23cc6098e9ba8cad4dcbc0fc20e6d0e6a961de008f26ee0bfeb4f",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "b8f3495ae1ad159c8921861fceedddad334ed8e6bdd695a5b74b4ef873956e04",
+     "tiff": "39bcdf39ad6d6f450055fefec6b2967f137da3b9661993f4dbd8022bfbd7fec7",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "1d76eac3ea05a62e9eb3010949d119db1a2afc9a0b42f71728f495927a9073ef",
+     "tiff": "fca7f246069725ada05cfba4991350dedd633dbe68358002be72eaa904b4e308",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_doublex__kodak_2302__det": {
+   "input": "photo_7858115920",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "e29a9568f543730662cf78fac3edb2de44ad300458a943f0da62711f6db06981",
+     "tiff": "5ac4c8f0dbfc6c6d1a4325a715b5c649e452f6feb3dcfc8b6c7deb117e3ebb03",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "3dd00eeb1135afdc8763e3cdb4d524c1d81fc648ed5b054d28a5ead1b7838981",
+     "tiff": "9318c2a6a1e3c7b600d56ebb6eb25bd562a57555323507be3d98b60550c8ef5d",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "photo_7858115920",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "21760e8ff24fe169ccb7757abe6016cdc243614d8a8d3f840fce2a9ede7831e7",
+     "tiff": "915fe526538ea19b8c50370bf988facde41fd1f7baf4159a68645c47a68d434c",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "fa40aeaf5b29d832373e1833b26f14ba46adb1a5c36b08914f610f5bc8351777",
+     "tiff": "a2cef0c2d7f86163ecb7722677641177c4b03af7f6e58be9b87511028c39578f",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "643ba5d4457555c7cd68e5cbb0d28723ef4e9225700f93534e65fdf03fa1fb4e",
+     "tiff": "2b2f8e063cc18d5b1967e91ac1fc0d6ac6fa92adbf00f243e0570360e697b717",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "photo_7858115920",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "a8b64ca715a57706ca8d83dd9c2952eaaa90877bbf2348683371c6a19abfa9e4",
+     "tiff": "1323ee255536d5ca130aa9393389a470cfd37026810e3c54c792f9360f42827b",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "351fb886324371d87fe1637c2e0529df73138a1b3070418c9c6e119ae406dd83",
+     "tiff": "2c47c20029f249fba083621e8be35fa1cd1307716a801cfd3f7cf04e74756d15",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__boost": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "boost",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b82402268fea7c948d00587b7fdf37915d8fe81930d4f887e239d7a62751787b",
+     "tiff": "1934e6319cd31c438c54a0f9aa03433dc4cae00309eea87ed9dfc4d02986eebf",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "27131788257fddc1b2406e8ee51be48961a8b79ba0e99e348df8694e163661e1",
+     "tiff": "e690c679681edab590553d37b126f8923640a858d30593e12434a77deb3457f7",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "6d73422d03b1de94725f3f0d9942a9e446c12d1df9ad1856a211be9dcac09689",
+     "tiff": "ef79d5eaaf9ffb87680c694375ce251372dcda7be053741f76f5c3bacfa09c37",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__colour": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "colour",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "fd699d8340b20bd2fcb8e0b3f23b7f085c740c3cc040cabcfd12fe1f408e8d0a",
+     "tiff": "0b3abc9114557aaf072f327b6db8fa028456a9cfa96d9492234ffd1fb0ec2561",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "bba65f849cc368ecc0d662e31adedef8842309746e279580a885d19be6c3b9c2",
+     "tiff": "ad5aa5617db5f2a9c073d14af881fe25d6ff0326af03eb08276d63913c694331",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "aa5131efbf12f40de6089dadc8cce7b09722d3710b2ff351888d29ba801ad2fe",
+     "tiff": "3d2f45fdb64fdd2e52cf32561f6e81dd419f70ed145c222614478e3829d05fa1",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "39dd9eed34a02ee2f02139f169a765466e3f370d260ff2fb67567e65181af8de",
+     "tiff": "9f39005df58a8ce8651a5483b507203f3424093ec8375d77415857e14ea09606",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "18a046ab8d11052e0e52ec324116eed4904bac7b7a1cc23c88131ea53ca78080",
+     "tiff": "ad99deeeb035d9867888f0b2ab69e5b8ceaaf34a04eb696fca397e6f9df0308a",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "022f89ced4bd640d7446268616439fa7335829fd846350a7a82e62a716c9a21f",
+     "tiff": "9be17230e9be995884925fb32d8b365d66587d9bdbd3b4f09cdb45650f3dcbfa",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__default__border_35mm": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": "border_35mm",
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "f5e166ad2f27c5b2acf82dd86b6a95b24b8d420b42a2b37cdd92fdd50716798c",
+     "tiff": "1d4e6e75f7344c7d267e7db4a13091f529b0644d952c5abf81e75f52576da888",
+     "size": [
+      1005,
+      926
+     ]
+    },
+    "f32cpu": {
+     "f64": "6cfc4fcdb8d880718f8fea239a046bebf44e5d429e2882d2c00092240efec39e",
+     "tiff": "768aa5a4257ec50b4ec6c289f2ca57950e05274b0b464fb1460234a4b02e13c2",
+     "size": [
+      1005,
+      926
+     ]
+    },
+    "gpu": {
+     "f64": "dcd7b8058d4d0c7478ca056465b8d74d645a0854d9555212a0c8c59a5f0ba068",
+     "tiff": "54b76650567219818323920d40765b9c2558f89fdfa460227afc392c1ba0e811",
+     "size": [
+      1005,
+      926
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__default__border_keyline": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": "border_keyline",
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "458e0d5ea03662fbf0654f671175fb57a72028f4055ff70c4b155b785f8ee92f",
+     "tiff": "36466600e5739a413a92bae3558b1f161c606aac6d21c9c6494d4a76cb10d790",
+     "size": [
+      1016,
+      1355
+     ]
+    },
+    "f32cpu": {
+     "f64": "2c0c71017433432a6b7659d69ec2a79ea006b16842607794b304e3c1dbe7c9c9",
+     "tiff": "ef78b27a4505b461e5f50cd3d4badfce19b5659f0ecf98a3378f143d5cae6118",
+     "size": [
+      1016,
+      1355
+     ]
+    },
+    "gpu": {
+     "f64": "166a208156b19996a3154a143fedee5429bb0140f3b759ad08726e6b87379eba",
+     "tiff": "a57ead298427417bed8c4384a1b7a3029d0c574452176ffc2cbbf2804d6593d8",
+     "size": [
+      1016,
+      1355
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__default__crop_rotate": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": "crop_rotate",
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "7482cf03a4c1f631d6506726009e0d655a38f1fa2ccff5181fc6be98ee605c9b",
+     "tiff": "7055ef6befdd8db43ad6b0e5674a2b3ce3cb5db34996217380193f53db4f4b18",
+     "size": [
+      762,
+      538
+     ]
+    },
+    "f32cpu": {
+     "f64": "b2eb5fb422e204bb12d7df65a945e61608e5ea866ffdf73e573f5bc995b0c588",
+     "tiff": "c105c56c57226b2053af15fd1556ce750318901be75c53bea586c5530aeef0e7",
+     "size": [
+      762,
+      538
+     ]
+    },
+    "gpu": {
+     "f64": "1391498bcd8b1273649c30f59401f5c44dacde77ca498d4e553abd5ffe9a6047",
+     "tiff": "177eba6cd8b93015f29b297c841adcad6f69c817d887874c973c57b4d209f96b",
+     "size": [
+      762,
+      538
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__default__resize": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": "resize",
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "7a3979ed16e234d20b930e7c88977cdb9c0ff4b4853b31d3d727ac1ecd1cbe54",
+     "tiff": "c08b0e302c87d074ae156a2d135b11ddbc01d3fd0f83916b3c9371f0df97db81",
+     "size": [
+      600,
+      399
+     ]
+    },
+    "f32cpu": {
+     "f64": "08a3d906cd7a142bb03d0ea00641a6688bee253ae90cab247087fae9312a24f3",
+     "tiff": "a3068e8c67849a8887c50ca55fb1ed91c48e346e4d0bb6cc23bfceb9996f63e8",
+     "size": [
+      600,
+      399
+     ]
+    },
+    "gpu": {
+     "f64": "4fc3f74e87b1bedfe3bc50f850640bdb9a98919e7c3b55687819a437285cc327",
+     "tiff": "ce745f168f9e2b9d2ffdb029ab825b2db04aefef95d3078e13b75be06602e2b7",
+     "size": [
+      600,
+      399
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "ca158e6e2bcbdd3e30cf3295df4230bb4a4e9ded5b0009cc8845c8b60cc5a155",
+     "tiff": "3cdbe6b1e01e71194e80de9929873e6af3e242aa0a8205b6fa5b43478dd9e5f4",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "e236fedc084b12e65eeb431c638d9a87a21d7751891f23ece469c1d013973c0f",
+     "tiff": "611bc9d73c66a85dc3434fb4f488ebad7dde5e60f0ba40025380a89563f8dd0b",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "1744cc753468e8a3a48bc84967080498926996cd653fa5f94dd198ac5dd891de",
+     "tiff": "abd0a23462c9fea07c1c030af7995f96134627bd205e8669f9f09067c66502ae",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__diff_bpm": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_bpm",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "3ed29b2347ba5e92e6cae8aaf244c719cb62e9ca4f41f13b2a54d4b4c92f4f32",
+     "tiff": "7272c555134cabb1a89308b15dd25036ebb7f86935ed4eaa04a43c0e910d014e",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "54f9d87ed95507b2c48f85d05bfd1eb16d54fe4d121f8142eafd2adae3006e76",
+     "tiff": "5abcffb8a3d1bae0b934041b4ca888f2ba5f4f092dae09d282fe8de47b29944d",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "893b4038ba124976416e11e3c17d348142bcef3a06904769e8dc9d9d0d2e3fed",
+     "tiff": "cfa524129a84f0ee267787d5b0adbcabbb7b9a1c3da62d5324cd71e2f93028b8",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__diff_cinebloom": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_cinebloom",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "3aaaaab3b6f69d9bc07dd60729c77bb5135250ebc18a93766529c530bf963720",
+     "tiff": "ce03ca4dd74c7ff987673f4728ae652d2510b9cda214cd8d57549cb22b744eb3",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "731f937fe89b1279d05db276837590d51243dd332462047ed42d7bcd7c3a5968",
+     "tiff": "e84b886119708b90bc673c3da982524fc9c2b25b8ea1d68d2bbab1f3a0fc3f1e",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "d27fdf39cf72f55af2fb4b2f6bf3a7add04a00398e192da75f4580bcfcbc81e1",
+     "tiff": "63f9e8065bb287666cb7eccd98a206ee4d738dbccd527ecc189f57a88fea3a94",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__diff_enlarger": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_enlarger",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "809db3261b92f717d78d94f18f53800e69098d42621bdffd8821cb1b20faa46b",
+     "tiff": "b5364c3f3e9be88c85f0736f9e1a2b327c9433a6d489f4014b94880a6d89120f",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "a281d5eb325060327fa2d4740dfa11995fdb8dbcf6e15cea1474b9428c878872",
+     "tiff": "57c30f45aeb5afca51a7c9896c7a3f55aa4e7985a68638b06a3042fc3921ff03",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "746d677b799ad5dbb244a35ba71f2642421e827f5139511e1182f0fdceae284c",
+     "tiff": "7fe915abd4a8217d65a6e051ef432890c65a75b82eb5d1b6749f54a75139732a",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__diff_glimmer": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_glimmer",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "a04d5230250c8b333cf39254c34d04d90084467339d07a60bbfe4dc869382bd2",
+     "tiff": "3b74b4d2c4e06b1355f54f4bef9769b2cedb90e1e117149990396d08ca4f8fd5",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "a9aa9bc41a8598c1cb25975d588233a31f6175a86d9978c485162d7916c29eec",
+     "tiff": "4bb0d3a4f944b856905e5884a5051a4cf0f2bbf8b45ced4488994a5dbab63f0b",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "a55c0b913ff731ab9b6d7f33f481f6752e8afeae3e2bd758b2e0e5ca5112fd9d",
+     "tiff": "f7e58dd4d6fbf52107990b47394affbd1e2202746cc4edbd2d41262bef126970",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__dir_wide": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "dir_wide",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "716edd78437df4b388ece48d41903dccdfe7127ac7f951dba6d5c44a1f0bebed",
+     "tiff": "f062c615e0ebbee466740dae88be441dda8cc77463d676672e8eb0061879b2c4",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "59b7f802c896bbb0ba49beebb55c6c75a2b52298d9eef478ea6be86d79e0fc88",
+     "tiff": "d1bd71a61883e6e4c73402e791ca2a676816c26f44e39bd46cb2418dc62dec07",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "a35eab98242e22eb1cb101c3e97bb219bd85b54e655776b1b921d16cdaff3f21",
+     "tiff": "7a4097bb1011bb0263c95428910b68141d3939ecf873982b5625b0fb68d64c60",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__grain_off": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_off",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "fd699d8340b20bd2fcb8e0b3f23b7f085c740c3cc040cabcfd12fe1f408e8d0a",
+     "tiff": "0b3abc9114557aaf072f327b6db8fa028456a9cfa96d9492234ffd1fb0ec2561",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "bba65f849cc368ecc0d662e31adedef8842309746e279580a885d19be6c3b9c2",
+     "tiff": "ad5aa5617db5f2a9c073d14af881fe25d6ff0326af03eb08276d63913c694331",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "aa5131efbf12f40de6089dadc8cce7b09722d3710b2ff351888d29ba801ad2fe",
+     "tiff": "3d2f45fdb64fdd2e52cf32561f6e81dd419f70ed145c222614478e3829d05fa1",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__grain_off_coarse": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_off_coarse",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "fd699d8340b20bd2fcb8e0b3f23b7f085c740c3cc040cabcfd12fe1f408e8d0a",
+     "tiff": "0b3abc9114557aaf072f327b6db8fa028456a9cfa96d9492234ffd1fb0ec2561",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "bba65f849cc368ecc0d662e31adedef8842309746e279580a885d19be6c3b9c2",
+     "tiff": "ad5aa5617db5f2a9c073d14af881fe25d6ff0326af03eb08276d63913c694331",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "aa5131efbf12f40de6089dadc8cce7b09722d3710b2ff351888d29ba801ad2fe",
+     "tiff": "3d2f45fdb64fdd2e52cf32561f6e81dd419f70ed145c222614478e3829d05fa1",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__grain_on": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_on",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "132734b9ac430b0d4d1c1c8b51e73445188e704a97a995d995d60c7c575261ce",
+     "tiff": "ece8da43b0e1c1adb82c7de314d793cd6553c917e439910b6c344240e73cd16c",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "4e898688ecf158a79d97b2f22ea3e3afd435f714dc3ca2764463c8a40339ea4b",
+     "tiff": "56645f25713380494f516a59651193bad2302555aca01a6c4a975e63003b2ef4",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "f9c55e2814b8c90289395dbec83238a3e974f9d0e6bed35a360e0a95cdcb8b29",
+     "tiff": "680bcc7de43a403a08ae451ee02a1c1dee1e7cccb9ca6194cea77724e6d45c20",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__grain_on_coarse": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_on_coarse",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "35d60cc68be92f9ef05492da955692232058060304fb935c6614fc2bf8998326",
+     "tiff": "0eed3229c0866f3487029bfb16d775c15694f9b3ff70231f77da3defa8d9ee9b",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "6f94b18f23ae7936c2ac639e11c232b55f7b8e2acf13e81b041bcf2516f09a85",
+     "tiff": "e6e822ec1ac2ffcbf032b954000eca51bcd49b5b5769f4b07aa2f71a29940e75",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "55b4921301f5211a34c1864a514d6f1106997abe8f53b5f346c34c14bb89d71e",
+     "tiff": "211d49b1e20bd5661b2b0815c81423e8523c72180a56c4fb3ad8937f2ef899dd",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__halation_big": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "halation_big",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "45cb8eadd40ed97857a6f720efa37ccba5ae8cd8b47fb0ae3d11c4e0beb57888",
+     "tiff": "4f9798f4825d3d9545f90c7453a8b276e524353591b58cc75ab0c58e03bf07b1",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "21fd81af99e1d5504af6a1376938adad02077adc3ffe3db994d0ebe361512d21",
+     "tiff": "ea830930f9ff293fd519a95c10e51e73bb42628226df9540a7e59e76c4fbcec6",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "8ee4c6de05eb3082cd44706abc550ea065ed39c6f27c86c8d545fc5b8adfadc7",
+     "tiff": "6426a61963bd681ec5c95d9b8c079075a8ffc4c87cbfbdf2c92c3b8859c9c3bc",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__lens_cam_large": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_cam_large",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "c00d8b6b03d4ba97611270371a6f97f225561e0ff69d5c8a4f836444472e4cb5",
+     "tiff": "b2b312f7b5bc3a7024ec60c0f57f903327bc6fd14405805e2312ac0d9d3263bc",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "f671e330cd0c2d3e786f8340d914d8343e0957f0117f9f34137edf2b9d7c613d",
+     "tiff": "fbaa01fc4d1b927e02b5b432def04e20daa3ba593f397ca40a7da05f9187b2a4",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "5917c1dc65c7408bd9ded49b95f6ec5064ac7a8ac06dea5a4cdc20aa9bc34836",
+     "tiff": "5b5f5e30ad4c22fef8e99daeef93b8ab3f2871e785de4c801a60c07639c61613",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__lens_cam_small": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_cam_small",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "5da1edc037ce2ea4a3ae8aabb7a03b2cc98f6729d71b2fecab40afe30c6b8eac",
+     "tiff": "3b59e089b1bf543cd2d52d8ed00f1d8e692cb309afddea346248f56082160e24",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "8930b0bb0c9ee2dcab577170c7a8d76779231088621feb836aea5d8f7e9d20fb",
+     "tiff": "19f5b4a3090c77225c26b7f5d1205224a4c0ff66bcb7e088e38073c154df6684",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "603aa4896a67f3248f192c600cf9f7229611da9543d26d1eb9010482333a16e8",
+     "tiff": "9165c011d005b7e53259b81b38bef14d3cf515d7dd55aaab29e95125d00af3ad",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__lens_scan_large": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_scan_large",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "627d10127e57a82008435bbd4633c7b7b5894f14d9439796c9265b2965208f53",
+     "tiff": "77c6dedcaf67bfd51ba0ff5d13c114ad33cdaf084e87a612f376baa9cf802e92",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "934026b4110e7affd32cdb5e3112f593e22dd90b170eca7f03529b454538fec8",
+     "tiff": "e374ead0f21075746add259b81f6c3959fa8d5523044ef0e42489711888575e1",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "5ce1b0d1ab662f99acf63132d294d4efa2a20eff9f2495225448c2ef19edaea1",
+     "tiff": "0126a5d716659f27950bd50fe4904a9661a1d337af0ea87109bd5bedbb0f21f4",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__lens_scan_small": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_scan_small",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "715cae10f506d6f30e3120f5f3dfb432f9675e1d714a5543f549fb14f2cd74ad",
+     "tiff": "6249650f0d3d21c2ee219cf4e02fd9a8505241cfa0cb8a2bb20019b735012325",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "2c207076781cd4327cfb452d6783b30c49702b18037035ea912008cead314f4f",
+     "tiff": "f4d5e80410191a065333ca4d0032513ef696d0c352a9d25f71c22dd85de9b822",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "d910fca469726ae45d6cc84957696d1095c53ceaadf981a61bd538cd70ad5d6f",
+     "tiff": "30a715531792fe6dd30171551bc6f1c2da590d96db4865f958015b16b0fd9893",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__morph": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "morph",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "073230bb48f3f7dd48344dc6da382bfde1608dc576da97ab99c7ca47de62fe05",
+     "tiff": "218a3768448b2e3663f1942d794f045ba016c125c65c81bc0a7a04d200df37d7",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "a465f4c73ac5886fa4a9347b34f57644dcfa2e2cf12d47729cd28f7811bd5e9f",
+     "tiff": "c26f1d492fb1755d44a1a7e7f8baf16a179b545e353548807fe2604b44256670",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "e6179eeb1d60ef6fadb2eb5f99a4d1ef298afa3bcfb4156227a94f5f1cd59f87",
+     "tiff": "277fe74bfc63eebbc0bc1ab2e83f9492cfe67f1caec903e8ef2ae2990fb34edd",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__preflash": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "preflash",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "2ea004dd6805f8037e89e6a72105842ac723b0fe412625a1644e7b8f530a3ad9",
+     "tiff": "d74ef2a744dd6b03ccbbdc89e80dd0e83bbf9468af6ef9f8e14fb74dff7b6cfa",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "ea13385230e520159744873b77ec85f96747dd94f87c6de16d4e4bac3d493f39",
+     "tiff": "3d3de2024e141cc9dd8620c08d6d51c7e270f82b7b4abfdba44c1053f941bc62",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "5b873063c5de5c700a3b4aaa59e07c010fade6952e3135b6b5085b4a51346969",
+     "tiff": "a46bc69fab6246a1ea5935d7256ebe9974327969a4d5510230ea863b67ad9a98",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__unsharp_iir": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "unsharp_iir",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "176933cec9ccbfb516034e236e086080ba40dd2116e46cfbee2d7c7b507dfcc8",
+     "tiff": "0deb5c376153d17ca27c5ad99275492c09c36074dfc6679696697eb1c2f752a1",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "e280903e7a00cbd56e56f1cc559a2e6400d70207dde91eb55094648e819017da",
+     "tiff": "67dde885533b4e8e0b7016ed0bd6e4e56553e7b8ece3ac10adaf402732dd7ce3",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "ba596e148f6c5bc79ce58fa78bf7c7df32a0bb099aa03bbf862640a98a9d7816",
+     "tiff": "95272b1c6f2bd18c2dff7c44c1ca9268ef24e0338f7155072418180313f6f9fe",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_portra_400__kodak_portra_endura__unsharp_strong": {
+   "input": "photo_7858115920",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "unsharp_strong",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "ea867681ed6f915da9da80c6f3cc0ff660028e1289c730c7597b18ac8ed34089",
+     "tiff": "2cb91ba16f095bf546e219eddd63e0ec6bec463bfb54d89042a7f06ba0b049ae",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "dff7968b26d95bea1b8255495efe4ed0f6c18ae96678823c07ba7153f37bf8eb",
+     "tiff": "36965624a8871336fce4dd3564add539bedaec74c869e97d4b638063c8955e15",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "7f69b1da8d80028889428a0c0fec7333b05b9405a7923660b21e872dcdf0b1d7",
+     "tiff": "00ccea9af73899e5cdcc5fc2963b8227756af6b937cab654bf45bdbb12e1f098",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_trix__scan__default": {
+   "input": "photo_7858115920",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "c31ea8519f61c63d828f59003ddf46c28585ca174e3a976d84fc617c63154bd7",
+     "tiff": "c1a1ce5d6209a6169ef6d081c910952e911c05152ce693497e2c596f18c55ae3",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "9301b86e50e85833325318ede07b4638f022bd87dc967bd6ba62ba96c514ff43",
+     "tiff": "8e9a2d0e08a3445bca3e22269c2b8d4f5cd8435ac9bf5f12547d8dd540ca1cf8",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "39cf82d2d508b6cb47d46358a349dbf8bdd6383d77499f819e022c4c4be72f0c",
+     "tiff": "bd7d46f60574806165f83b6b9d252387ef95fb6e886c2965eda3fe99f71b0aea",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_trix__scan__det": {
+   "input": "photo_7858115920",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "3b9ea987c3a7b8c1e76192117b04c97126c9780a3c6b21755921f470c934f6dc",
+     "tiff": "8356d9d511abaee4d22da9e61e3f7947e81dbedf80b191efda503d16cbd3580a",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "35a3099c56fd92866240504aa00319c6574d454d7aa9c9495312b64219515255",
+     "tiff": "611522aad4f13bee85267dc127dc1bcfdbf70310518d86b8f3ae933c44ad29f4",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_vision3_500t__kodak_2383__default": {
+   "input": "photo_7858115920",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "c78d0f2a55b3e79ac2fe4066930aa85c0e98acd0cf8efd445c74330e27d717d2",
+     "tiff": "01bfd2ab4c4be41c0c9d95c0879c940cde5741c2c0008718fa5a3a811bd91679",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "f32cpu": {
+     "f64": "87b39a3000768d78fb36d3ecb351a941c539613da85f13d2277cb5d31b61e497",
+     "tiff": "1713dfefceda378ecba3814a78ea8b3ff24167d8ce9dc8de8761d96005bc061b",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "37e5ae21010886d085fd21a171f4b83ccaf64bd58d16be995df97a7d0b847a95",
+     "tiff": "7e1c47b9b6b63d9c9fbfeb8a6018ddd57cd73f389a1929dabc5935cffedd3cef",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_7858115920__kodak_vision3_500t__kodak_2383__det": {
+   "input": "photo_7858115920",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "f43c26505d055bba9a3d0d020bb63b5e8da9363d2b96a08574d65da6133bae9f",
+     "tiff": "cd4077e46cd57e3878855b21bad67442031d99016808849abbc69d99baf40c0b",
+     "size": [
+      952,
+      633
+     ]
+    },
+    "gpu": {
+     "f64": "12063eb8f04e0ce8ab9654d26b24e1589e4aeff0a64587e0203027b53b502203",
+     "tiff": "4ea9874d0390934922661b661d083501973b1e41aa5561301f16013f77f80fa7",
+     "size": [
+      952,
+      633
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "photo_DSC_4985",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "5083c293fcd32afab46cf14b1e4c66528bd207e055677ca9ec36ee6fbf5a4143",
+     "tiff": "f077123acc7bdba84d74357377114c20b71a0efaaa68052049fbac5797aff4e2",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "0c40bff9be05a0e48840253130ba2a13d95aed3b52a3a4f96539e2d83b57f69c",
+     "tiff": "c6613324e9f3c0e9341fa67b1d9946282e8508b25eca1b1f35ebd0260b51eb1d",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "2f83fce4bae17895f9cad83ffd652146e283322dd8f06d72f5b7ab8c16964de6",
+     "tiff": "46736b7dccdeb255ac334e1e9acb5b06b4c1fb34aabc93e3a719f91533312ff2",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "photo_DSC_4985",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "36f185f0dca5a87110a6457da09c9c4f94514c2b87732012a3f4d3a0ebdeaa1b",
+     "tiff": "a9488dd47e7f4b4e0039c227338306cc45a6c7fdecfbb95bf9ebe258c99d5bc5",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "aa33f50f4b3a6b7495d9067b49e99a96113bf76e4148ed6e25cf0c1e0c3f343f",
+     "tiff": "b5b64da4aa03dee96059b468c649f3d2eea30347d72353d58a52e88cc0290db3",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__fujifilm_velvia_100__scan__default": {
+   "input": "photo_DSC_4985",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "e542cc55de23b1a533530878971ddbc9714ab2ec2058656672aecf0047d22409",
+     "tiff": "46ac51034a45933814ebb61b2dab5a83bac07866f05524e3cd822043808560db",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "e085416daad0558eab97f418d964ac20d843f9a35a33449a26631a84738c3434",
+     "tiff": "4c0f9ff487353927ec04bc9490d1d3f63844ccc5544c21454b303029e894ca63",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "2b4fb449187ff9386e01f3eb2e0add992b76ae5b13499201ef73d7688707d0b0",
+     "tiff": "e7c89cfc9dfff9ba7bed3f322b9e9c6c88ccf67830e989e4c2a98c2faef8d10e",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__fujifilm_velvia_100__scan__det": {
+   "input": "photo_DSC_4985",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "edf81fee8c0f5bc850c5b7737f45e878f41ab055214e824b653a8826bf4e87fa",
+     "tiff": "6df510e380f9530889e3b0b66ad73a3fdb33cc42f8f313e4bd1ac8be6cac6aa0",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "38f8a65242b09a62142a3250f3f07311cf7804ba5d0a5eb4a45003e8c9e176a3",
+     "tiff": "3d986c4fceda22154cf39cb58599fa5dea23cde57b70eb0c3c16945f16b71515",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_doublex__kodak_2302__default": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "ee86c62b3fe0b75e58d017acc70cc04bdc997bc1a0b41d6b38c0122802833abc",
+     "tiff": "5bf32253169997c4cbf616f84b679d9767fdcee06a104f644e6ad951bc6223d6",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "3012f3452ed5a910a2e644a2a0e0f9cfefc15e0ee6ada28201f7197941e05e01",
+     "tiff": "b8d926ba302b585cab9b52a778fd7e9e53c4095e45b55d2a3e860ee875c1a9c1",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "d776f81191c7984ad13d19b918c1ff7e922e2d91796793727e08c152ce69bd23",
+     "tiff": "6e755f1472af94e82a9c1a73f4bf007d4cb83c6261c446f5c25f5dddbbc763b3",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_doublex__kodak_2302__det": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "f66d1cac688f43e0ced1ad87cb3b51ba3983472beb3b6738a03926dfaaab46ec",
+     "tiff": "514b609d5cb0c4f243e18d0af7888ac546dd143f01da54d60bdbb2fe0b17a0d5",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "eb7ea8192294ec2af6c49f9d59a0d85fb2eaaeff5d384d66b04d1d84a05a5c31",
+     "tiff": "f9826f88213ddf47a63500976e95070cb403211f6130c1d05b385dd9fefdb7c8",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "1397b871749b1f0287757d63d9c0183e26b9678b90855efb4e065a7d4f7d7a9e",
+     "tiff": "200ff02c96fc8fc445beab5004829a7eddb4e4fc8eac555afa3145f3fea02c26",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "e225223f94b9201b65b2aaa5261e51adf9df8f59d028e975a59f08dea2062086",
+     "tiff": "238a58d76b9a657f18222a4c0d3b00a9914abb29649d6382d37cc546df2487b0",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "059f242bf853d51904f89302f52551022a4a6c08c1736f3f60fed1f741a0e148",
+     "tiff": "926c20e3c25a05df23023f5bc2971935eed76fe1b5b9a3ab45999f33282635c5",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "8ffae2dd4259bf3cd3ae802ac4b4a9d08454d84c87385d18e2a9bf20aa650852",
+     "tiff": "6786aee0b81aa4f2101e31cb82485bc16b9b835337be8106a720494e9af5d896",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "387cf68c8aad1b80047b933798f06f929ac26fcd05994413affed58cfc2b7e4d",
+     "tiff": "f1c25657b1fea7cae5d26cb8a6e5d5f6ed54b91c7fce3aa8c733c233a9e73334",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b0bb56b99ae3af00e9fac9c4c0b1747f8baa99fc6d816d91fa0db79a8fb1c04a",
+     "tiff": "991a8709aa5febe585f84b0b75eb8ea112d53417f5c4a04e684fd449393bf191",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "e6b13bcb123eda832fb2023a7fc6e43918c26ed6a4f9e7a0fec9587da59f35d7",
+     "tiff": "300e5525ac98df32a8b99df3eefec75b00ddb7a9e6506d940721dc2f6d4b85ae",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "330687132da737795adc323fd3d7eeffe3c48a68a2f3746c0bd42af835320e8a",
+     "tiff": "96e6c134dd1f07b5d4f6aff34d04f3cab9eceb06b783e559adeb6c687adf7750",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "11aa1ac82b6bfb887dba914ce2d16efde9a01a62220600bdb805686584a2dcf9",
+     "tiff": "2d9c420e83bd4a0d54d0078d84acbcf0e10fd8bb290ecd9a32b3d770c60102d8",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "a04800e5f1740ad39f368655df5bb2b2aa57574bd9e7e7fbcdffae08c7689a20",
+     "tiff": "bea959f82372d1b714d8dbbeb6ef95d38482844efaeea95757c0839341be80e4",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_trix__scan__default": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "0fef613b467ecc9c11c83e0d26e0444ccbf2b42d3a3eb27b5399a30305359ecf",
+     "tiff": "aac3c0cea625b5164c9658263c1728049e257ea138dfd042919046c8342381a8",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "e38b73fdddf7c0c57613cceda7260452804f62a7bee7cab96f732865a9960d96",
+     "tiff": "1521bc8e9d64522178b68648a4726767b8bcf2adafbff6028832046c97587eca",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "ccde50b00230d4781d66ce7b479986ee7051873b78611ed2e93a0499a56dda3c",
+     "tiff": "baae1677e4ac755bf0d5b8b1d5c63e973af3af3f0d13e08c427d071e57d0af3d",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_trix__scan__det": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "8d32b0e73abd8b80adb4a386960b84e65b88d6904b9ba24401971c7d5aedc68c",
+     "tiff": "36515f8fa4f16e4cf7f83cbd2daabaca7fb7bd7ddbd1e75cfc2bb6178f8975ef",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "8742f4e7db1eafd2dafd31dcbde88a2d81e827407adcb1817a0d605f73fa1130",
+     "tiff": "f0b539dcdb1282b9d183cc5b25908efe1bc0746998f1bf0404446ba89daab751",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_vision3_500t__kodak_2383__default": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "3fafd27e7fe0b71f6c88f6d96cb31e875b8a0c805fb8c47125edadd3ef160efb",
+     "tiff": "a7bbbfe0cbfacb712030aca85bdaf25cbc67e9fde42c6a16be4cbcfd6fd1d077",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "f32cpu": {
+     "f64": "f5ae8db584101e5e70fec807718288e71500194505ed2a879fe6cf859494eeab",
+     "tiff": "d8d9370f1cc0cf4c38c582d5ea1cce8e8529d35fb8226416f13282f589acdda8",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "ce23a6b84d33b623bb39e04b6b6dc2728392e7e44d191977ff142a44ce054403",
+     "tiff": "de8cea2c6112feee195ac6ce965464abcc22f590c1dd5428daa8c9ddf779716b",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4985__kodak_vision3_500t__kodak_2383__det": {
+   "input": "photo_DSC_4985",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "bacdd950768c7ba6e596a39d5a6f73f634730e150b198aac1aad70eb18d46b59",
+     "tiff": "655af7cc0b6bf263df82739ce2ba6546a0de3fddc97aedf026259ff30444a002",
+     "size": [
+      670,
+      1008
+     ]
+    },
+    "gpu": {
+     "f64": "b8e43f81c22630db492a7ab6fe445148f43ee1f74ed00797f344f2f84a555cf4",
+     "tiff": "848ac488e27f8965e711521a517c28fd737ad77e82dbffd5ed68650fa8dbc383",
+     "size": [
+      670,
+      1008
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "photo_DSC_4990",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "62f81d704c151b7901774e2d83a5087847c7ef59e7b9d2cdc04f1b9964eedf53",
+     "tiff": "69037aab4775e08e74689df16c09699fce6d5c9936a132da3a93d302adf9191a",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "6672bb8593e4c26f22e7d1593322891c42a3aad3e3588ab658371aa2ae0fd8c0",
+     "tiff": "3189d42567dcd9aa233391b9ad3425467e6aa622af928a785221765162370e63",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "bba57ab6a37a7150af5cf5fcc8188cee33c9b053fbd7264db493a084d9f26dfc",
+     "tiff": "f4a6f65b25df79a55e205b9143469b6c48745e57c3f70f67870223f50f9f106f",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "photo_DSC_4990",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "01d4494da355666c8ef4a9c48428ed367948bd095025cb28b826eb269516860b",
+     "tiff": "7925f6593fce3dc8a5c8e4005ecadfe2ebdc6624f4fb610207e4bf94515af1b0",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "fa33e7d23975d00e370c17e37d34ce24ab4bec078a9d3879bddcb996ddf1ad5a",
+     "tiff": "10c74e9426166cd0cf7371ee29a64910c496ee2c5f500a10dad67e14829c33ca",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__fujifilm_velvia_100__scan__default": {
+   "input": "photo_DSC_4990",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "550a567521a1ff065effb764759754816975ecec44dda80d5476de88da6af311",
+     "tiff": "b9b7edf38ff838434d563e2b88f74080e1723ffa378cae5e6223778ecfa54d93",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "4ee86362e5c3c23684916b7493e9f9da99a3c65581aebed01005a1b57129af4f",
+     "tiff": "f0d8db623a6d8885b16398e02f211de1b56fc17f7a6e140fcc356fab530f2062",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "23aac8c818b44e4cbd146861bd5941616c57efeb88807e9376976b78bd189adb",
+     "tiff": "9c402b55bdec92d2a4ab118895d34d4bc3cb1656ab9a9bbe4e02f5e9980d4af7",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__fujifilm_velvia_100__scan__det": {
+   "input": "photo_DSC_4990",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "42a14e11b9c9e970ef930d3843b0e6219edfa9b326c67a292231c1acfb5a61ed",
+     "tiff": "4672be86acebab6cd52d035f72537596745885eb132fdc9cab4707f4c3513409",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "6ada352a049241c6e06887a97c6bae3fe539893a0e8ad1725d01619a4e5c65f8",
+     "tiff": "fa9771c193c054ea5bba1dbf4d021865ed8cc3305fc068fa995eeda7d2edc0de",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_doublex__kodak_2302__default": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "aceb46c59d7954272051a93ff67284b40371f18ba1f34cd300f31d51096a4a82",
+     "tiff": "b28e459cc10844a5feb52d1f04095be958cfcf5f864332afdd03b71ba848c572",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "d2bc0bb8f5f356dccb61509941ad5a724bbe5d6040df331a09c3df8db0cd2173",
+     "tiff": "756cc357551efae24829fa7fc050fb7ed0043f026a49fab8000e2635acee42cd",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "2333468eedd65173fb1fd851bb20d7ccdb46ec53505cc776e990e478cdbccb32",
+     "tiff": "0b6e1fff307c147410c577c801055c1f43092fb72d7f3f546e5e856c4c2dc77a",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_doublex__kodak_2302__det": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "18a399f72d624c61765996372458e0011b21e27d099a11868011903f51a41eaf",
+     "tiff": "1f8c0b316e50c5a95b9760c2bed801919e3edb0c4ca8be414c1dbf891ddf592e",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "56f2b16baf848adaa1a915f63ef2ecdd7577c56705c97ee078e13c385ab4ae3f",
+     "tiff": "4d35698f530b88a20214725d65147b7701853a70c20787547fdfd357408b6dea",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "352c700b427e6a6eca20fa524a6284989a4ebff787a3ae0d54d599edc56e6a35",
+     "tiff": "d528ae8023fe187878773ee347395f17d8521b7f9111b7d505e3ab96ae53d44d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "a2aa1327780aab363d6df9d401045cd3277bb61f1e69d3cde2dde15b54fa62b2",
+     "tiff": "f2dfb957409cfcc0ca4247e0f6f0df49e12129c505efc63d6e23627727e86cb7",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "2e7242674ce00ce16c652ecec6ec65f04a425e1ee95c141e5f35963836a59715",
+     "tiff": "7819e313c7974309aed6a6ddc96b11bca30ee19fe104909e4480c9a6fcac254e",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "546a6efd2763acdd6ac7c0c0b19ee7c1f6b2f8f77d5b591493eb9e7854c1311c",
+     "tiff": "3b6b90091fbff0b782c43cb801e170c73513a43671adf071528f584c5cdff2bd",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "af89a172ddd729d2219b283544ad835badd5e1e7fab08f9d0e200fdd9aba925b",
+     "tiff": "95c1ec4ac6b8f91ab1c1b2aca8fdb6d8d41d2ebcfc4f79738b133aa78fbca8d8",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "ac4cd724ea6094641058520ed36ef47c6437d2cad49a77a8cb7b2047fe232f45",
+     "tiff": "473c0dbc987e039937cddf20cab7d065e4f4e5fb4c9dc3c3d193ef19f7a01d16",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "e29d3cff03ef264bd3a1baa108941dc9c0cc21cf4ff36625f9e6a44656965981",
+     "tiff": "af988b3dc5f041b82529f77baa7cec3c9d27fcc0983a3bdb174f4a82aa2fa42d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "017902cb3a133144746881851826c864cf2734e884f8536971910202a88362a9",
+     "tiff": "776de12d4ba4ac3016d9b7ca3aa47959b322af00b90e5db348b92194c6ed461a",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "95902ae00855143afd25ffadc91514c51d6004760e8e1932f175d25f0d478a7d",
+     "tiff": "628e9ca231ffd09b17a49540df03c79530f1f0c37eaf6b1ad7e974987f78105e",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "a0ffe7e4cf44aa9229526bbac3e7c5eb5aa8d4214917e18aacb7eef3e1d7bbe0",
+     "tiff": "f3ef0378d479e2ea41b62d88b8cb365b96434afc4082fd438d91e700ffcb07d2",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_trix__scan__default": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "92be901f973b1ec8f4440e767fd117bce3111dcd445997b34dab6d58e9799f32",
+     "tiff": "52d80439118ac3ad102a4405cecbec8ffc9ecb9500654b595ff1b5208646069f",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "a1b381973786abb20983b13d7e4e6436281d46a6cf6029e96536c698ddcbdf2b",
+     "tiff": "3d57de3e3dfb8724a0624aa15f42cad5dfd60a8d27e506ddf453801a759b4a2a",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "5af209a97924a9a9a809baafded51bc9270b42cdc61af7d65947dbed78cc1f7e",
+     "tiff": "a19cf6b7514a042ece46ee308bbb3b718073b525135a61af3d5a35de9709db2e",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_trix__scan__det": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "78ec6f3b0af431240dc6124a72ebb0894fca7fd71470e747053165881884ad42",
+     "tiff": "41033cc0b71b03b3f38f14c43895d68c05c4f0c97ec832d07576a20bca9f72ea",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "a3e25bb1126a8a63fcb8c37371b421796bc4a3b9cf917f1a72f62870a8b0af85",
+     "tiff": "a514e2d2476a4db45645f7b601eecf0d2b9ac19bc5528481433ee465a80e4294",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_vision3_500t__kodak_2383__default": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "a64b6fff9fa23fabae073cf6fd64b5063538f92035b6466bb20a3020ab661f97",
+     "tiff": "50bacffda6649f0ec5828e776883c0c261c1f2be2437a3291b33fce615c78036",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "26ed75c81adcd7fb22967cc583a540ac6dc547cb8b4402e9686d9bf0a30834d8",
+     "tiff": "0c03ee53196bd2bb2cafee7fb4495747bfef277d1b803608e5c1c8b2324955a5",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "b3edf59ac7718ad16e78e98eb0dff38f94617c2f92567cde152a564d9399c168",
+     "tiff": "d1da6907c7e65ce04ad1b55d667a67b040b5fd369d0b4c19e1e414b24830f2e2",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4990__kodak_vision3_500t__kodak_2383__det": {
+   "input": "photo_DSC_4990",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "7357158fc710e936b01d6cfddcdbd0a0695c27cadbcdd057efbbdb52b399061a",
+     "tiff": "23154f63af13406c7ff533109ddca9eea07410193ef2aec7e4d40e057efcf971",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "b5e1097f69727f49261c6d132dfea6b269d95fea4f0358c16c15cd22fa5e988a",
+     "tiff": "cdf17cae12644fee93dd053ce54c46d4cc282f00e6242a9dcaee0e5898b8c8fb",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "photo_DSC_4997",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "da90b4ed1f816f5ce18ab1d1eb1c26a9621786bb7ce044086b4e92caf7e14f6c",
+     "tiff": "9fbb552ee3420275c40592a15f4893b107ca09382449e0c4e5f76d4f8795dfdb",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "0d060a80084a7f69762de46c0fad5a89bcb704445c74d0c71272d4384b6671b1",
+     "tiff": "60608a6cb9eb556bdab3af3dd0cbb499036c73736900d45ffdc1a9dc7444d065",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "13bd8149b8eb0318ea8e4ff7b1d05c8f65c86961b8157e4b0730b0f5f99b4225",
+     "tiff": "eca2c28ea9c7808d8ecdb1979a5afbe07df212147031c0ad829687faaa7091f2",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "photo_DSC_4997",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "db5cb9044ebda17edc1235b6922fcbc5a0c591f60c9a99eec6e5236b2573fae2",
+     "tiff": "bae607573ff614e0f0e8d8424f1768cf2ac247cbeb72a3a7fcce33e92028b4c3",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "ed134ac4a5af6d73dca97929bf390f95bfe679a8014a713d65189c5dd7422e7c",
+     "tiff": "fbef52a886896184652689e5a26fc7bd71ff1936d42acf7ad1add64683c72551",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__fujifilm_velvia_100__scan__default": {
+   "input": "photo_DSC_4997",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "346c3d666223b88b0023f6bc25ec2f3ee0bc2dedab9255b8261beb2e9a73f355",
+     "tiff": "120a8969403866a28a20912c186e3056e81bbc5d99ac29b38c0c734a76117212",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "ba1fc5da18ff5e9d0303c7e02d76053215a5bd60800e532612f255718d5c34db",
+     "tiff": "f101f38a8e8e061f14fb981dc668c7ec9e2762bc0353f5442296eb5c2276f365",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "7aad1e5f3e4b7f63242e2dbdcc1072701f7b71d558c2998ace6a7c2b2f2cfa84",
+     "tiff": "1f5f4dc81a12326a610fc1fa2da6733b87e4d25c10e382da6e548d30060104ce",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__fujifilm_velvia_100__scan__det": {
+   "input": "photo_DSC_4997",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "57a1ce8aaa6b8f6f0b5af934b66d6756a0fa16d8b8d3de1e83cd34131bc42234",
+     "tiff": "56d9d914b743d99daeab2836b6b68f5398b7548a6f80c2c62ac63326ff5e203d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "b82e1457991bb90ee46cad3a0f94474e2cf1e32f28445c68f1a2d8cd5f3e3b77",
+     "tiff": "474fdaa648a3fed05f33806818da04df190faec49694ae8f1b402d15399086d8",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_doublex__kodak_2302__default": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "47ae1a8145925561ce4f5796f59aa4f1a2ff9ea85ad966218b7c73aaf7d3425a",
+     "tiff": "eac1bc5c98893449b7b6a9c5585269cc27209884ad47e906245b43b33cca7772",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "b5d99cb1b5b2a207c7edcce5aeccc035e16052dc9b2947e660d479ae937bdf31",
+     "tiff": "056c9c41e03ddac86aedefd0fc2062536f7f2f8306652a45c179679031a446b0",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "302a23bc62be94e6be178f03908de819a72ba43d9f88c28d26bbcb6a7f7bcdec",
+     "tiff": "3c148e502584c4efd8932099c5181d382e19f7b73b333a8ddb07f5e1e9140eea",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_doublex__kodak_2302__det": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "fb66c3e57a4ec991a426213880acde2a1e8705783ebcf020c120e7fbca18ef17",
+     "tiff": "f487ba8b8c29aeca9c51eff5993a62c8858176b00f5bff7eaa816acea2d06de1",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "7fcaba023787f692d7ceb24734b77357a50059d6a619e1eef46dc8a5268a50ed",
+     "tiff": "00b6cc4475edcc04be4c857b5718c08eaff2bf7ad5434463ba39cf9764bf2170",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "1d279970a7bfe2621fbd17bf732864c87b2cc7a6aaeae54d8ca852d292a5981f",
+     "tiff": "68229a053c16cfa8478d588763b12caa0f93703f79ca7b59d166c65153ebb98f",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "0b38c578f6a5509765de3ee34eb5e1cf4c6fe5cd2e7b7b94c60866a0ff6b8c6d",
+     "tiff": "ff9325b1791970ede27378263689b5775890c15f47d5d915639429901ec81e11",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "c60ac5e9add88bb0c7b26f0026683d39366605d5399bdfd948026edbecb28592",
+     "tiff": "abe14ad801807089911eb9f6cb274d6d8f63f7535ae5941fcca92c12dd572622",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "9a54ebf641b87c356fcb5ccd87a3af22de224865ea481e3c1aa15a995209f1db",
+     "tiff": "adca6c25572f73228f21a4e9a9d15b68e1491f6f0c1f91b1ee936bdecc9fa3c9",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "d7fb227898a23ca0662fec28cbd4ee69fb744ff538bcec5c2a7b37de39a2ab80",
+     "tiff": "a1d878dd8472f9377487044995a14e3621905c9a133e3b29d6f0aef6ff435607",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b2110837d413408544fde047bc3f04d3e93aa99c2063a1306321c25856603997",
+     "tiff": "7a05d7fc46d3c98d88de400be31f809bdbd7e83d6cba1b2813a6f7ee5cf2f824",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "6a3fc685a1bc4e55e31585c945d45de908d8fd772602b1387871908d5bf026a7",
+     "tiff": "062139e31fb197eae6a4111abb247fa31652f2ee58e0516f957b65dbd37765e9",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "f5e1c434241067bea2e72e6eda837977ad766033001a9ca22db850bf75f6f761",
+     "tiff": "c68bfe2fe34874ac429abb789ec67d34313e6f6ba801d919a9234740ab25543e",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "2897b3d87f0e01ed459c0589cfaa975dd78e17e83f2c1343616766aed2f9a62c",
+     "tiff": "8c04e39bbffdf082331702f56d3168062072362b771cdbcd96bc5f9d016be884",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "63e30b6b07bf5afc4b80130ef19e7cb17aed4a7b4558e3fe439db66fcc60fca0",
+     "tiff": "a8aa1426c42eddf2ccccb40fc99a587f5366253db34a4a65b545aacc5f906863",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_trix__scan__default": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "de56c054e227db63ee81ba32a3083075c73a23e308b73309fb6d45733ac2f37c",
+     "tiff": "0b2f6b8a012a47ac7c00f4ff9cf53b083d0ec58bae020f23fbd6bc889607730d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "c6affe24c2b458f1a9334845eccdb31cf59e0223ddd66ff88108e755563d4107",
+     "tiff": "47356883594d21406a8419a7cdafbea3411eca5aef28aa7a47f34ce994f35d8a",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "61e9ea7089de1bb3c05f9c1c781396e6631e774a7079ed9132df227691b7db40",
+     "tiff": "78d5a4b2e9406868fff9cdd19c8f98013074b2e167fd4a23d097e7ae017d0cd5",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_trix__scan__det": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "1c29a0851ab7431dbc6e91d2d41bb0a92e1a95f6729f49bacfeab957d9b0f6f7",
+     "tiff": "729af92237a9d0036570cf9f30fabd202c9913621eeccb41aa7887a329e5de25",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "39aa37188c68523d097ccf45ee9427918b1353df542deb80705f127b9c9655db",
+     "tiff": "e266c648c6a3ce867276dc3595e939de237b6f9f19ce710186660de2b7af2e09",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_vision3_500t__kodak_2383__default": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "811f0cd09f0b5d88678387c7e00ae71ea00df4d0fa59bef188117c69983cbe93",
+     "tiff": "34f71cddfb49fbe2adbeaf4d3fd5c27445b671e3c48cfb4a77735e27952b757f",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "0308b7ff801066bb8086327ef77e5ca4da7d0e47869406d8b6c77748ed7370a8",
+     "tiff": "c35daecbaa47852167784b6fb00f66d41f3c97a054b371084e8baf4d74febf88",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "40be532db05b2ee0e938e841b28ac3c4b4417b7b3b9725cbefb5ad5993d7511f",
+     "tiff": "2a4351610bf6d280c8b5ff09242b63cc1552ae988622d00d78309641e57e9379",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_4997__kodak_vision3_500t__kodak_2383__det": {
+   "input": "photo_DSC_4997",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "e9aa992c5e656ebe9fdd83891e1b0f017dfe7e67e8f5d37f18ae8be000503756",
+     "tiff": "821069af800b8461e3223db44a9fefa2a2092508e5864f0c310c945ab4679a46",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "2f96976b8b9d34df3bbc6c30f88505b0c8ec1c972ab5fd8322113a54ded456ca",
+     "tiff": "f9d97dfdcfe93930e0f377b77d0fc0f2f66dc3e3dd6194325f5e09e900254f3d",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "photo_DSC_5003",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "a48972723aa5bbdf546e44f7d1002fe7d7ada79a666afabb1c51fbb029373d94",
+     "tiff": "a94cdfec50652044df29ff1e10eeb1ad9f1718c13c50154d323ea899aa2420e7",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "46907a9f78dd033e6af9fc78fedab4a89c9501dc7a559f9ba14faa2b3499bf9b",
+     "tiff": "238c00b2694a1c835aa37d3ab8d1fe4c18618d049305e24032a64cba98239188",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "d1e646c5c4940fd7e451468f7ea419fc5aaebfd4c91eb84461a5f4d5a016391f",
+     "tiff": "62796096b7cbc4d43c9e29efac30dee1c5bbab55152cb6cfc96c8d706907905f",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "photo_DSC_5003",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "f77f62828b2ced382c58fec3de029195e929995c98b6f2b51c9494dcb05065a8",
+     "tiff": "7722f6aa680f71cfd941c275f4d658d53f6d2d3759491f3b0177eb4786a944a0",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "9006a6de2c670a95bce3c01b1dbf2cb7c78b4aea380f415e8623aeea3ec87c1a",
+     "tiff": "b7953bfda562e0813da1d7bdb6f6bd9bccc2ff73834b70b5d54e2bf3c2e201ce",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__fujifilm_velvia_100__scan__default": {
+   "input": "photo_DSC_5003",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "ad32da1b1314c62ed717d29b84e61def782d397a348676cb15f4bd1de45e1c3f",
+     "tiff": "d004f311fc9a611f3632c1975e37822d6d01c34a80e159d0273ae6f259ded236",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "0891737a889225a3aea72999f7a24d064da929f3cb0ee85799cafa544cd49bf2",
+     "tiff": "c4c2f0b71a2ceb255f2b63f481c37339b337ba146628ee7b17631398f749ee44",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "0381ac26b3cda9d34d8f1f232e13ed14a9344ca2090f1a6f5f00aa3a8646c74d",
+     "tiff": "d05bb9e29221de9514be79be4bc6241d64e384e679a64a50a48407c5f5b73a41",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__fujifilm_velvia_100__scan__det": {
+   "input": "photo_DSC_5003",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "8aeeb9f8e8695a2ef2a7d3e719bc069f0db49ac1d064fde40f2657eb6daabb84",
+     "tiff": "71cab87154ffc64b7d3530de9ce7fa82b4eb6301ac7ff3f514b6a8ea9e1c486b",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "b541475e2af5c6f7d6a006105d0294edfd238a307a999712a17f396c141b9997",
+     "tiff": "e00df73e37c0709a236091b7437d35422bff5abc58cb5413979ace84c8786876",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_doublex__kodak_2302__default": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b82de9e970aa199dda3809904e52b7d37d128747906f964ca03f841be29b4e04",
+     "tiff": "79a9a7f9683836795ad96a0fcb5c8ed66bc893611cbf910526d1d2b9a23be3e2",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "72ae4e9d60504b834ef59067d0a4c52e8f20eea67898551ccfb92ff76f30b44d",
+     "tiff": "382d10008aa6a47fc4e67b9ad87527f070867726191e50a18cece15461cde943",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "b6c672379ba686031cdd11f55797f4dca7d158facfb50de926e6151b79785b44",
+     "tiff": "f7bd3ff0ee7bb6defef2bbec7714d01c88dfcd0a42c64be39281c93c0a0b897e",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_doublex__kodak_2302__det": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "2b768538474a83012ab9a18290ee157c9a8edcf40ae71e517036b6cf4028479d",
+     "tiff": "41b26833073dfe7ae544afe2539dcd3d008611548ef2f7eb28ef1e1c2cbba470",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "e951f7d0096f09000726eaa0bdaf097a7a1b5e1ac451819ee6846409fb254735",
+     "tiff": "a7dc597e82831491689f7b92b402d63fa16bd155bc2468fe851ef17b3301fabe",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "a52b98d655d080a2894ff53fa64f1d39638213bb88c1cba3ffd332027040946c",
+     "tiff": "cd9a7d91031d734b3a762afd70e729fe9dd42d0c9a09ebe8c2e65e718d616855",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "f8fdf265aebc35fee3ce18387ba09a1a62aa894852cd50ba6812420e9b100b3e",
+     "tiff": "9832f6aa2c3fdbd8cdabc52f59aeaf53c854c5378dafd4a5bd84deb6cdeeec17",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "4581b16414e1ba0e68b39b51ce05144a0aa69b049a9a1b9734ffc1f688d516e8",
+     "tiff": "6ca57b4545fa68246afd18f07630c8bb2e5f0809c80b2761821c107a008a2805",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "2e8997e82e862c006b0821553129730fc8516b8de652d94bcc423c302e4c4e0e",
+     "tiff": "3d82d4c6400d570f1674c72b65529ad62e89c7141e2dbb17054e99dbc3d0c412",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "6a752a263ed98256766d75796062312cca8bab19bc36371d29a33af63665b4de",
+     "tiff": "93acfde01c17aeda548c350465b98f00de16e0441c07d452998728d7e83a238c",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "447f0f6f347d62a9a4ff5c507bf7994b24b3742216ec0c51be3ee93a30bf33d4",
+     "tiff": "6de09579f5655b04fe3eefb38d27bfce038c6f7fce1bc54d0989c5a2a836356e",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "b395f3ab7038f66708580f33101de211e18cc8727d08fc4db6bf1a5c2fa9188c",
+     "tiff": "7992da5fb715f566c4a55889f9a7e56fe33f9ea1aa7a416d6f4d4810558712b1",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "39e0e29533ec48829a529ef38f35e348905a282c7ed84b4694f3673d10b8dd28",
+     "tiff": "5a3e98e8ffcc6f03deddd884229fc71c2669d6f3d3814df06ad6ddb9f97a7229",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "cf0e3c26dc3b0735fed6100be64d0eb5314a7fea1ef4526a7d630bc821ebddbb",
+     "tiff": "de90ee1f92bd020845e1075d735c0fb1825eadb7fc62c3a22f45824361a3cd87",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "ebfffda22955a9cb583020cd8e5dafdb5a8ffbfde999baf3369ce46fab8729e2",
+     "tiff": "2d2be2b3eb9eb5d0f939d7e5fcc2a7d617b7425604a1e171217c2ff880fff6f5",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_trix__scan__default": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "786bb38da3b6adb83d2010feb29371109dd4a49d982f108e8489c77a7ca0f254",
+     "tiff": "453edbe5ed6a45af9bf7b4241139ccb0293b1968430071d528fd06c4ec08b04f",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "4460497a7d241ea1471a5320ce552a797d06ceca6d2aace45313e38512a340f4",
+     "tiff": "e6c29ce73ec4844ee45de8873d02dfcd8d0bb29920b307c4c8166b11b1a06194",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "84a76b12feb676876f38505d12652fc75f051b6c5bc1e954ccbf309c4543f4fd",
+     "tiff": "014cd4e97b33c29ce0e5498966ba999b495c6109aa8890265225d7d5feee6626",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_trix__scan__det": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "4b084eac3899198eb83b1f89890c787e24604ac4fa154a622a87ae77bfa9802e",
+     "tiff": "b23e9106201fce411d6fe96712145ae174c4935dc55a7f86d5796170722e515d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "ef68c11f76d138cd1ed934ef3bac8b98c731e99166c20652f5f59dd885bec0a7",
+     "tiff": "4563da467633060844a93ff912e55a3c0cf56247e64df8b8d7b1f0a6d9fd35ff",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_vision3_500t__kodak_2383__default": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "fcac4bea73d10646b9ae7c3feb9a461f9493691bf5ae141b28c41eb2190e32b2",
+     "tiff": "1b220fc2b49dd8cab2e40e75e27e65d4df0dda017eaf1b84becb7f73408e5822",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "ae69722ea0fa2a320e107dbc8d48119150be3eab5f6de79cad38e834ef217bbd",
+     "tiff": "1f8642bacadb9609f112adb87cb0e4d7ab2a0147064b2896847f95695f391e25",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "0f032b31457884590bb66af23f63083b7786cccd8f063febc30b3b4f5d4abf4c",
+     "tiff": "b3a0ea98c654483e9871f75d241af567f0deb79de538a989c8651d68b81dbfa3",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5003__kodak_vision3_500t__kodak_2383__det": {
+   "input": "photo_DSC_5003",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "e5f4b18d654bcd4abfa8f8e3097c709565eb46390f16619efd8d6e9b9fc35f4b",
+     "tiff": "3cbb12a7e215e6ead727bca1adc81a23888499e1277f719c30f55ac2a80ce366",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "ff4557eef8ab2f38d1beb1ac201243ada598894e988c431b5541c5258c296c68",
+     "tiff": "d3d2e73e223904ea1f6b66ab0e85b891c25969f1922f0f79d9e5839178d594d6",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "photo_DSC_5009",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "1267334173ddbab156d027f8920a33a023b3e918f67a3f52d716f99af825b20c",
+     "tiff": "23ba7799539c6b498f19d219a096052c270c00293ce83bee98f47eb427b99a4e",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "c8b5d67ac33ef32224db530bab9ee3e52074413f6ecb4aaff998c89b4caf183a",
+     "tiff": "9925adeb98749c0a9fd3cc7d3da1f6050c777a0370122a61699eb348afc25272",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "8f1325b91fd478e47192b514d83e252aedfab1276abcb0762ef69c4a939399c2",
+     "tiff": "7b8c924bd5e8345b0afb60d88b7556a688f686fa6ed6d1e39b50ec24d994e2ca",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "photo_DSC_5009",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "c79126d2ab7a590d5aa08684c18f82063823caf7274bb67596d8a686459c1a1f",
+     "tiff": "a852dc156c1d83e1b74ad36449a1f63710ac93c2becb78f4da2caf30c52c330c",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "3636d228e404a2ed1480c3dd0d957718de5ac195364a21caa22231fc28e49a89",
+     "tiff": "588f0c87fcd43f4b20d20ed3a500359fa498b960a71437063390a3767a253e33",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__fujifilm_velvia_100__scan__default": {
+   "input": "photo_DSC_5009",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "9e72dff840848af7bd0f96766fb11511f530dbb9db312dd77fc3ff719caaa334",
+     "tiff": "d653db0808c6b6782dfb23e6b680b466112bf4bec72230c4646dd20a313e824e",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "9e5d4dca18ec7c3ba87355ef10176f14308031c2370b25ecba27ab973681b6f3",
+     "tiff": "86ffd69a2e2c64eb376b7ca2634eabbe00d45ee071bd0b1ad047dbc61266c883",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "da7d51814df182f3004457344c77badb6f1aa314170ecbfddf20e54c21c415ad",
+     "tiff": "8a9246580be94b8aace4b13a1b29652db43f3a37ca79057316d0904e725393bd",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__fujifilm_velvia_100__scan__det": {
+   "input": "photo_DSC_5009",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "e257e3c5de90ff1586404d259144a1103575fa29aac33fbdfc8c41f1de68d916",
+     "tiff": "189568b45223648d2c79a4441c712a592892a5da440d3ffb77a9edd064b51397",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "40a700f1ab965edf223a9b4bd4e40e6ba29fee115bbd72cb73eaa1b17d8cc3ec",
+     "tiff": "7b0429fa5217a024693d82ab291247235a97825a9e4deae8636870510b450c6c",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_doublex__kodak_2302__default": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "93344adc77259cb36c3f0c13733a4b7c50c73dae3bc58b8e6a1daf6b22c59990",
+     "tiff": "27f29c5a57664eb5231e4d5f2a680e157bb8d1574341449ee4d57dd684cbe9ca",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "adcae9dc32a0c495e9fc3f149bb61ff48eb8b705336ac1faa004c2d86c27b5b4",
+     "tiff": "9cfc054e528658b2a387ba0df1b595970c7ab2e92a05060426534dcb4f6db7df",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "320ab13e7f361bb472f665990abe3a3ce9fb48ad9f094062b32876ad35d1488f",
+     "tiff": "fab4514a62a2b9039a0eec9a8b182806646a2dbccc96980696ed97e14173f234",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_doublex__kodak_2302__det": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "5365a3e7d75a2e8d5a5ffe56a30bac3da72ad7243961f4086595e279d27525a9",
+     "tiff": "b07b9a318d9582ad8f51a7153065fcd5bb0259aac4d52e92b6f43d1e4069321a",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "f91279e8824e50ab666db068456f2c4a0965d544d38e396557216ed3100b5960",
+     "tiff": "28e822a7b9e4199c3b71950b4612d896aaf8ca356219144f26a6772bd70d178e",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "86628cd45753ec51f6d1648b17b71afb04824176ecf0293aec8bb5d13a53450e",
+     "tiff": "df30745ba3793994d2bfed27b0f97310991708ff552116b8ab214326ad3926a6",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "58ac6cd2fab631ddf0a329978a5edc0fc9529ea9019393c7d10de423dda9ec74",
+     "tiff": "a0cceb27d866a3fe4253616f2a78446cab4249347c75074c18dad9de9752b06a",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "6c70294474f2f5457bb26f6564673146697eb2ea2ba4b7e80a604251d5fc5d43",
+     "tiff": "4dac45608c90bc29b060526aa73099865904ec9ca1c6a219bcfe21ef5e66ad4a",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "c5b9d94bea3c0599747bf9a4ffd0914ea96ab4ddae8a087daf122b798ab90402",
+     "tiff": "e32c48a2b18765a208d30f17f2d59eac16d99a76db807f90c8b2c7e67c3fa84d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "dea7e9c4f02d5d95255831ddf7cc45f4a2cda26fe9ff8bb0d9ee5922b96ab9ed",
+     "tiff": "5efb6baa8d084f66ae32f358f2ae9a5ea63227a9d7d67a3ac71c71a079581a48",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b695919558b20aa8a924f8d4fced9fedccabbee6eb46dedfa879e2995a9da90a",
+     "tiff": "e5041d7979aa96d0ae0c1bab6575c00d1ef7c378b457a89dc2597a669d6e1594",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "309f5c81e8dc8adf8cb7cc101ab17bf4b54e1f86d820badf654ba7186686d1aa",
+     "tiff": "df2a200aee132ac7d6bb31a5c64704314a51c834dbed0d477c5852f8d05bfcab",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "2c8130290db981e3756264782bdf0d5d35b4053b50ac9070c51f661736c8d67f",
+     "tiff": "c03e00ceede27f3c3b1953e7cf1ada8a8bd987d8dd8efb47874aba7dfcfaeccf",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "4f981b855f95f6a2a4d6337bcf77205068afabdf6b20855e3e83d9a61800422b",
+     "tiff": "9d0ef7e9dd842f4ce780f2aaf5e76307e5dd84b3fea7e98dc2048d2e0387d569",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "8f7c5ddb09efde580641c08cb1ccbbc7cfba6f5a1b93ee6a81e82b7d3d2a8824",
+     "tiff": "f9acb7a5c93e9d40587f007272c336d8bef450b22ee017054f4d647e2e6c053e",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_trix__scan__default": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b959f9fde0fbcb982be08bad8f2e561d5e9c9338c0fa28091790c7e77bb5ce03",
+     "tiff": "08329c9a82f070834b1b566e9de610237894f54551ebe43893cb1ff160c6c4f8",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "85bebdd85fb08298256625fb2220b7a6c919008756cae083af4b0c75b8c5d60a",
+     "tiff": "2ba707246016c95cd6a6b3c81538b1846817a8cd435ea0a0118f4b095fb2c86e",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "eb64f15e615fe7992088e3d3d7c2c9db6cfd37a701712b43a0dc0e83e273b28f",
+     "tiff": "a9cc0e627e248c2adad91a52f24f06c37e93b81435e9e81edf001ee4c6254d40",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_trix__scan__det": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "782ead08303490ada2d008b185fc6f965b7a024bf7ee2e8b88862b2eff068fd7",
+     "tiff": "af130ba1e8c18095edec2bc1e79425cd2dc3355027c0d919814b752ecca105c6",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "a91eef536ff4154d22e706cce400f628342727f59ceac776ab7083afa93efd86",
+     "tiff": "07de01a350132fe507e3ded97c5e08a3763485a923de01042b8c2fa860e103bf",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_vision3_500t__kodak_2383__default": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "7c55e3ac117a5eaab22a2ffdd817bd52d15f97bbfe7a33f18da6e44ee87829bd",
+     "tiff": "f9daacfa94c2d5c38fba30a11d67ecf189efaf4c0fd258704fa5d411619bc17d",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "f32cpu": {
+     "f64": "2fcd479242b55982b73f4c53ab07e0228e2b0ddd3c5283e0fc737e807445d1ba",
+     "tiff": "7efc8e4a0a2de622dfc20420d286606de80db23e82e763cb0aabfdf03885a964",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "ce9bedcd1dd98d6482b251db6678032c300cb119eb62bb0774efc61b249ae54e",
+     "tiff": "13771a255774ccd012e07c9860667e0b244d3efe20faa78c7bf1f7ef5a5ffe0c",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "photo_DSC_5009__kodak_vision3_500t__kodak_2383__det": {
+   "input": "photo_DSC_5009",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "4fab2c784c603775f2e06f11df473cc0ed748ecb7f8a9f6a1df96ce1b7e9d8d5",
+     "tiff": "1ed2bc3626674209c1b14fa714b3373b6aa6ee686ec8d5d043be9752635e3e57",
+     "size": [
+      1008,
+      670
+     ]
+    },
+    "gpu": {
+     "f64": "c26774a379c68ef45ece0d92ba5ac0ff50c3908f945562fa14ad7f5b55fff21e",
+     "tiff": "24574bd26fd060deee245418276c696284c13242e93d47d6f1e1658ea7419d96",
+     "size": [
+      1008,
+      670
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "synth_edges",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "aa0a14704be335dcd1e9603a927d40122d6d86eb63b9302c02e6a044315ab91a",
+     "tiff": "e34b8123a543c5fe2fc10c6c10ac9ab591ee63ddcd2abdaf6aa8718ff161d7eb",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "7238cd1ffd2025db5b7a0454d808f64c41b1a9ecabdc6b15dec428b90c5ad4ac",
+     "tiff": "b4d5ae4e921828620f9bd5f7be8c91465c79d58738370c41e1831990b7c87925",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "8381fdf41a12b23e77992c196d351cdb34e394f785b5cfae1114e9bea71e0bb3",
+     "tiff": "66bbe50f8c1d3f9018edb24ba76ff6ad3d35daa84aa7bb13de84a37273b831d0",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "synth_edges",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "adbe32da4ed2bdcdcb5b6a637aa7d698712c61daba52e150dd039a1ff9d3d212",
+     "tiff": "b7a6d155028afebb877d51c797e886f296dfc20baf7f64e4d2034ceabe0d35c2",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "d1fbecf8e871735436d64333bd4ebd02c0831f76f846a2150054b0ddf1ad2735",
+     "tiff": "ea6eefac836717c52b77dd5cbdf917044895c3b855a354a75f174a9e0070811a",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__fujifilm_velvia_100__scan__default": {
+   "input": "synth_edges",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "8a67724dbeaf7646498ead9bd817e4b99daae1453fd94286ef9701fa0be1a07e",
+     "tiff": "39963dda7af6574fef976e48087c83627e1447232cb7883ae7e98fc8003492dc",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "e19b5c76c2d382d16b1d3d01e9cfadccc3cf6381110b0a0e6f97952134017b5f",
+     "tiff": "760b9b131811612250ea8f4d68e597b1baee7db14b53b65e60c3c04f33e6700b",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "a82564d1fdb7f599cb48dfdf252bf88ae12a2945d26bde9ce1b926926221767e",
+     "tiff": "cea26b22b9bb7e3f06db90aff22b45f76a458f37992d40a511282fded73c0d6b",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__fujifilm_velvia_100__scan__det": {
+   "input": "synth_edges",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "d2c692b7ee97d0b4b1ed3ae1104d1b5e587f5e617465c3787e7b000da41635d2",
+     "tiff": "46651bc3b3dda6dd08641b8f22efdc5d7b1b43a5aeaf2897cb3bda23f5f6a111",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "778408ef7a51a2559399ba505171c334165817461ed0483fd7b83aa5a589065a",
+     "tiff": "4cd28af204573977192e724f6a433d376a04a227c7a1d39369cbb43609188848",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_doublex__kodak_2302__default": {
+   "input": "synth_edges",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "6076d43faa6024cb0750351c28e9e649d247be7157ddc1d58746224318f62f34",
+     "tiff": "85a738e39505f6cb10b52070154e79a9a614804d6851e3b7de57b88749511087",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "59a5352150af88e761eb22c0006a85da19a48faa5442af673f8a4a14f11d4109",
+     "tiff": "fc6f92b1f73ffe410dcc9c4c188489613ebf1478cf4d56d1c2a27831ac725ac4",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "2a0721db65e7c3a22a4104fe5e6ce556c78de1259963a65c892fc9bb0d5167a6",
+     "tiff": "e917717a89d37a5ed04e7b3a5062298c4e09f4af13cc2a80ad672c9079bbc656",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_doublex__kodak_2302__det": {
+   "input": "synth_edges",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "a9e7223381e232f1fd10a93317c8a17aaa384e0255538d26d26e8425670ed2bb",
+     "tiff": "77a92174854452ba54c6968478a9c138a766342cf5ad5f92527909f63cb23165",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "380094f5ec260dd2f176005151545fe176b143922e908cd7b6b1ff46f50e53af",
+     "tiff": "9b4e7ed69718d3c375068de75ae0d0f4aaae203409e87e9d3f0a124e40653562",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "synth_edges",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "0b3ac8764f284e2954f3f6691ec231795d07ee9bd4959e60df3e47a5bfc281f5",
+     "tiff": "abc98bf4e38e901db64557bffa38d449c3289e299b914533310a53818f445f37",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "65a954a06c16493490f5534965e4b452e10a539b12fffdd540a0e21615d96b1f",
+     "tiff": "18a7db5fd8b392f12a95e29f775257f32653434d140942a38145fb22f6b06833",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "216d0d6e2c11204e5481f02c97ecc33268491b8bb76b93dca91c6cb91d78221e",
+     "tiff": "ccb8af95434607f719e240cabbc565ef75bcc74d3e7b9917543aecc050e7f750",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "synth_edges",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "1bdae1333bf1b8361451220e3892e794c7c4a9f8b33214c73dc6486134a0f93b",
+     "tiff": "0e02695aaaea1b57225d493b1a1dd21bfabdea9868cf5b8712d4fc3665f55fff",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "4b2e512733224d1d564e5cb809e6733ab772463fbdfafdcb1e15b5d7709008f2",
+     "tiff": "44be8bdb57ef90037335d6f6ffbfa4af2de83aa04b6e886cb366ac2ff5bfc8ec",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "synth_edges",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "05650262ef718654690d7fae35e41385d827784ab4d04536f5d7b51c5447f636",
+     "tiff": "67ac39ef6de1dbc2685b6820b9cd49688654a8d28ca67af9817d4365432d56be",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "f9c4472470da926030d024ff71d4b60d5e6dde26243ee21f38129c6f5cf8d4c5",
+     "tiff": "74e857b742a5291a315f6785c05ba82bbe2c2168ad8fc09fc40225d4a897134d",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "f70fa69efe66dab951734082b9b2aef3bbccb8f16ce50a890e3af91295c7e27c",
+     "tiff": "24eb16193a8ba865a9b309c7db4ea5be218da8b945dfd6740cdd9a0238a0d67e",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "synth_edges",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "3d71227acdf8a7e988ccfb0c1313fdd39191b63daae32dc2efb7ca6157d3a909",
+     "tiff": "6d69360e0ef8c2bf4369c2a6f869eef33f3daf317b50301a1c06203b0a12033d",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "82e38b8623ae30d75036adc170c03f39f5cdf8d02bda5f487039ccaf19aee68e",
+     "tiff": "3e0df7b534faec1deca992ab8e80616cdeab25f6d206bd0815fb830a653d2fde",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_trix__scan__default": {
+   "input": "synth_edges",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "99b7712083ef398854aa6ddf6ac0824dc29f8a35769fcf9ecc66198b3cca3817",
+     "tiff": "1424edbc156c69a14aeed7ff5e27b635193134a6da8a1cbd66d30a534d052acc",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "212a7489c0fac42acb02460fa194f3e23a67db8ad1c6bc5e722b3e276e54c2b6",
+     "tiff": "65ee8fcd238b4dd659d6bf5904246beb30d28afe75ea861525be0894dfdc7ad5",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "aea1231d148b03172eb3111afa309ccebf8011cb7f60f92838b8a92d7f0d0f55",
+     "tiff": "cacbaced7da074ea2ffd4e484c6b511eff423501aa21f0757bd31b0eeda548d6",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_trix__scan__det": {
+   "input": "synth_edges",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "149b40d8f80a70d46821f2d9463704b29f5792e9711c54979c7f3674ace9242f",
+     "tiff": "1bd3e99d679077131072adcf772bcdccf70b503137ce8f21ac6e79d97529683a",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "e6b9521a7188cd09ff751bf5c2cd1b0b0de5b586a4ccab929a1a876157107398",
+     "tiff": "9ed9bed390137aca92a32da2180e9a57a22d58c5e90dcc9db343f76bb5959135",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_vision3_500t__kodak_2383__default": {
+   "input": "synth_edges",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "a60c5c5fdc7827726cd7143f58a08e5c93ed90308e9e462387baf39cb8664d5d",
+     "tiff": "bfb595fae56fdbc9e09f11c74a54fb0b7d5115ddaec32fd62dfaf2b37e49c3f0",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "51acb64291beef756bc8251fe038ef88b07832c033ef1940afd5dce20cfa79d4",
+     "tiff": "85f2ee454d0d6e697c7643ae94b2deac3ab39e4f7ebb14e31b177775eeb35b92",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "ded3836b19251882d2d590d99fad672410251b9fcc603dc2ee81aad0250a5c4c",
+     "tiff": "1c047e343b3528f209fbc5fa16585111b56d3ffa9181b2160bba84bd28ec38ce",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_edges__kodak_vision3_500t__kodak_2383__det": {
+   "input": "synth_edges",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "e6a9be322b2c47711aada82ec8de4f694fd767dd0d54e8a41f8cd28e9bb7f37a",
+     "tiff": "c6edbaf1d6c30f5aaeaa5d2d9013464377559a2be4e695f213633ea9102ba060",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "9ba7095c096b328ffa5e6c513c7858a5c24d758feb41b87a647d593f36df2a35",
+     "tiff": "a723fd3f350722ac443e18e53b51a4ce1913a015a0fd1456c804fd01cb711d63",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "synth_gamut",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "39d45d0f7f68f749d867a7c3765deeeb269dd834193f418a9358c3d942511472",
+     "tiff": "d7317583d9adf1f1f70d1f1c44d689495fdc7932a391046eb281ec01727cf3b7",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "ffd4ae224414986a749646ef98ca0274ea293de89ae8b5faa7c84af44742392b",
+     "tiff": "6d6a6f0625a2c3686de0dabff7475cbfaf9bbe4a7897b0d320c88b118e2b0ffd",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "e5af640d11c834629fabb077c8a8741066708c7045cb44e59ef0ce95ed635290",
+     "tiff": "e7dfe0e447395cb865826905eca449289b55219656d49c95f468d07b8225dd3b",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "synth_gamut",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "3651f96cd6e9f00dca0923d069ae77b27104a8406306dcfe755c4e65256b07a8",
+     "tiff": "35dcfe4cb369c377ba119cda5a391723626d9ecead982cf1c3e9ef7e497bfee3",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "39a40df3e3dfc19ccad26843f00e5159f713cbe0ed544b934d6216bdcd29a88d",
+     "tiff": "d34bafec8b012ef9747f44f6a40d331730dfbf9afb88db50e2fddd8713720cd3",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__fujifilm_velvia_100__scan__default": {
+   "input": "synth_gamut",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "b214426a9b4337814f2dbc644b01cd8859b1ea82aeb92da1561330931673e66a",
+     "tiff": "1c3afe40085627bc162619709b74c3bb612fbbbd03273ed1c86f513fd697e9c0",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "7768f0530f15a93bb814e425d4e38faaccaf57bf2cbee1c4a9502d429ae4994c",
+     "tiff": "f547f9c9356fa14034e902f499d5933c77a9108fb570e3f28b89ce2225a5a392",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "bc494c6782f858a075d64a4ee0031995cec88400dba12036590ffbf79d055109",
+     "tiff": "052fb12088445a4af5a486c909339193f1cb12ada7573d114e62d4deec5bef7e",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__fujifilm_velvia_100__scan__det": {
+   "input": "synth_gamut",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "7e947abd0725fc7716e790050325377eda62fd9070e472f7a05844ae0f2164d1",
+     "tiff": "f32f178210c579296c6eb42b2d3bcdf5157639031337752290eb497bd5f150b0",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "c19282ce75f26465358bb1c16e78bc08009a54d60779525a9b892e467b69e920",
+     "tiff": "16f165ff304da84c8c5b98b038651aaa75ce60f5018a0e588421dea00109b3dc",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_doublex__kodak_2302__default": {
+   "input": "synth_gamut",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "ad4978f17586a6f93b0d9fcaa02ac59f33dc640214452698dbfa0f0910f01ab9",
+     "tiff": "6d8dd81d090d01ab03ceb01a158c432afc28453ca314022729a71ab18eb61c66",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "66d7c4bf84873ce5a0f2264b66e06311fde9277c95cb36c6f13f1c035c718953",
+     "tiff": "6a0404c44e761de2b4ff472320041ecd33727d4d6b684ff8428f8805d2987dc5",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "d64804abea6fc5288fe9ae148efa08253c0aa8f31c1b6eb4edf1cfdb8fc771bc",
+     "tiff": "d09a8f0e609e87e1e459caf749ff7702b866921f2a1fc4080d0bf08253dbc1b7",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_doublex__kodak_2302__det": {
+   "input": "synth_gamut",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "182f60af5eca5a37115882e9275c403a4428c15280043b24f7e3cb08a0151412",
+     "tiff": "9e90751fa25e680d612f94aa055953efc5bc5d7c1e30f9dbb98b1a18ed4f0439",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "d76edac2a84413aa6e31d39549b2ac4b10bf00285efa1144ba2aaff18adbf3a9",
+     "tiff": "ba9aed5bfe4e7d5039a6d478f96d6ad46086cb472f98ee648db7fcb2879c18f6",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "synth_gamut",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "e4f8eba3f7ed19a33d4f376d5e7a8de15c48e23f504d9a39c934ec669df2d597",
+     "tiff": "6eb2a6015bf0e86d03f19c7ac19b01a85e5e9c0d8eb2855ddf1b4017f160fbe6",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "2f28af2e69be4de4ebd0e0f917bf828b1f13b98d0aa0bb5c49e51ac9dcd44bcb",
+     "tiff": "e02f0c5c6a5aae5676e7bdbe0f76ff9007ad18e04531c05b3f42c5e93724639b",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "94eacf7837ff63b8e390583386cf3928d95a75865dd37b4e2d159d55f2280d63",
+     "tiff": "781b64e158d0bfd805ea50abc7ef87575e118a63a9d8445eab90c918fab0e6f2",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "synth_gamut",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "c11246a0db1f70eb8c812825e35d8f4c67b9e4c35733883b15f1f00dec26364a",
+     "tiff": "9914b831b725896a88c6cc82188b6ef831730763a051f9c270f3cfd1618891b1",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "68c9488bb44fd532dc0ddbf04fe52460bf15945e09446a4ac828e5e1169695d4",
+     "tiff": "bc1c9106aebfbeaec5bde7b685f2b4b201cf915c8c429cbc0a9767eb76867d06",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "synth_gamut",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "c645fba5a49491d0b4b08476a77187ce55744bb3eba04c8dc0f94a9de307621b",
+     "tiff": "7b510cb7dcc3451584e3184d631c72e66a1cc681f7d8c50fea25d223d5d139ed",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "4f091eb67bb1c18fef1508d4abd294de1ac97771ade554e60474b83bc2070907",
+     "tiff": "86bfe000e0940c65e5859ce7e54963884f841b44221d1fe2842125b3d3875143",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "6081a4c20d690250a8f9fb0f871a420de032a5b892d824cd17ebba63a6e60a72",
+     "tiff": "871f7d5a72e9754ecb952331fabfe3b9f9662c1b57221911d83530eabac7fa0c",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "synth_gamut",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "99a46f10c5fa427bb37b401823dee6f10a35e97b78e0e360aef02567b537aa7b",
+     "tiff": "a1281f1f117c04805aa75396799f6673a3e9b3f6d4cbcf6bc5339e4af182aad2",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "d73d11172884b348d6301034c9e302d67283f3576b21ce9f873b32c47db1eaa6",
+     "tiff": "f4003023ca6eada29c78813f1e7e326554026b2211536940a759ddf77dbc0ac0",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_trix__scan__default": {
+   "input": "synth_gamut",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "4bfd726397ecd0e398228da4c1c26bc23060d66fcfeca3cb873f805411b0669d",
+     "tiff": "4c16bf2447687fa89ccd66e1d4d32f5cbcbe55674f5b6d3ecbd3d17ffa267424",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "79884d13a5975667b7131dd7858f54a79f807191fa99bba5e6f9f881913383df",
+     "tiff": "054ad40518b908794635b68957ec22597d2cb3d3d24a422393eca9c65feb638e",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "415d63f22fc35e7f3fa05bdaac08c5b7157de9500e09becf6371c88051383f8a",
+     "tiff": "332921622d4c17742bf580567e94a52f4a8f383dd4d30ba68f5f8c6d06d98eeb",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_trix__scan__det": {
+   "input": "synth_gamut",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "bd9d2b15a4127a436a76b854560e9cd7958eaf1fbbf45b59191aac9beebbbcfa",
+     "tiff": "cb069df2641bb7213bed2f48da458bd6bbf48bfb18c65a1ee8347d7294a6abaf",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "9ccfc384d87c89c0c27816622f163e6c230a63c76f8047d1cc7f77bc02d7d7a9",
+     "tiff": "6caa7150530bfecb283f1264ba0ff8465f5fe18b8769b727725231b2aa3324df",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_vision3_500t__kodak_2383__default": {
+   "input": "synth_gamut",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "2231bf1c08be017c0f4cc0e8bc16e89fc774b848cc1771e265faf9e6db79237c",
+     "tiff": "79b2968c851c1e2ad984fcfc5332c7385b32299dea132364ac7a2985c69e939f",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "754b8fb6adef19bd3df92b775b904018d149dd0488abca9f91f0c29009b08aef",
+     "tiff": "edf8e993c154e0460f73fbc104eea812b5743d6c4ba17e36a4bb934ba02b67be",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "afd121a0b8fdecf11028d1fb94fce23a5a4499ba7cc2db46d082a8d19ea436c0",
+     "tiff": "f0b68577d549c79eb0f0714db2b67eac37c7a596b827c1a4043b725cbb866888",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_gamut__kodak_vision3_500t__kodak_2383__det": {
+   "input": "synth_gamut",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "88e4af6f390c0473569b9a1bde3a6941000b80dbb05324bf3686f30779707d51",
+     "tiff": "329e7d0b7761d3ada79180612966a39d66102baaef9209a8cc3b2fe04e7d6dbf",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "f3362978d2877fa7e1cc11094d6d63514a7ad20326cd4ee171de1a20ffff64a8",
+     "tiff": "6f898a95c59ce9df9d9d59cc85de2718c12df23100d4db993e490ec68fce60ad",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "synth_noise",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "6f156408796f94d0e9b66905552052a8ca62c3867af4d042ab21ea24b51f7f15",
+     "tiff": "d12edbbdf856afe650a669fa3ecc6e95b1287dca3f79e03c0a1e60e05cdb43f4",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "12055ad2b2bb1a569f179035a09984402540b2f029d411556c4cc5cf85f7f9a1",
+     "tiff": "c7efa4d5752cb4e87bdc4267dc74591bdf62cef7c854fe84dbf411115813dd61",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "9ce889e0bc1a78ae21336493d5de047964df535d6af9e411f640aaad2ae2b6cf",
+     "tiff": "f70668c9c7bb2369096de1d2756e0a92c65fcb61fad3c76b2887d2c04bafb34b",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "synth_noise",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "4560c040b42a92600467b95f8a02f25bb78d13014c5e766fb7c36326a0813281",
+     "tiff": "d1737eefbd7fecb50cc5c3fa901237e9fe8ff09c73b7a9ee12ee94f683d4a98a",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "8cc3335fc29fe91fab1df4b64292ec5ca397346ee77480e058417df4815c3f79",
+     "tiff": "1a963040f9972f40d45608a9f3d24caee3064211c445e0bacd6f6fc541d5afa7",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__fujifilm_velvia_100__scan__default": {
+   "input": "synth_noise",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "63e90e4974d63ff5212c3737b2dcf2dd4ab3969b8877b340b8b6b347d0c14b50",
+     "tiff": "2d27d265a9b99f060fd370d3f8dcae30fa354c6f4035c098bf64b6facf13e790",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "b8ca56cf3690fa1d8f01e8b9633e90acbd853555c81a6937f3910a40ab92f593",
+     "tiff": "bdb99c6886102c8b9e0e071d95c0153a368c3b6c6d1813addcefc7719342b768",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "407fb46dcf3baf721610e252aa67aedfc4cf799b033721ecee0e3b4dddf089c6",
+     "tiff": "cd5eb3677e4a785358d16b0b7902747b8e80bb7314266b08481b0e064d81e3ed",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__fujifilm_velvia_100__scan__det": {
+   "input": "synth_noise",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "925f128588d5069535bca1249b0c025a1c6bcbb0eb625da14d030ea254ca9e11",
+     "tiff": "93a47a647c35bbd8e882f2900845082dc5cb5aa97efc27cfd8d17dd9b09c545c",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "d137877b2dc0a43ecd2dcf5a2e7854d207ed70289655b567369e95dd490b8261",
+     "tiff": "fc53e309c5f65b7be99ba9bcb451e57d6306f6a2e8b5bc0a16249174a84e6690",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_doublex__kodak_2302__default": {
+   "input": "synth_noise",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "d34c52b2909da602efd6cd2371bc5b47fd12c073d1ea455206cdf13da6046c27",
+     "tiff": "16bf3da1ab03555e0ee85a726932d8a6d1ce7e4bdd072512164602fa8b8daf65",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "d0d60a59ae65b615ea4e75bcbd46a1f53db21ea82fa1a242a21aa5508cd92ada",
+     "tiff": "f74ab8d96ace42299bb12fa6b00475778c9808626af288fa91849d278df40e2e",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "255850b2492452f00b8afc8c9e0b8934354a4dbf37d4d42429b484d613f953b1",
+     "tiff": "96d851f5ff5b33c11361d98844fd352b317f387e7dff9f1921cfcac0099dc8fe",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_doublex__kodak_2302__det": {
+   "input": "synth_noise",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "28febe05e8118126012b7875334424e846da5f42543fe3ec551552f6f1a3b039",
+     "tiff": "594c05efcc7f8398dd062269bebf03f63950408629ebb0519c8fa8b01f9fa5a1",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "ebc3e37217b9c6e558456fc62ef66946f6e6f2b3bbbee1dd7f2f0268d4868aab",
+     "tiff": "f29b4205b46d30331aade5741bfada6e90598dc0d26d3b428bebf47875546cb2",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "synth_noise",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "2a22cb4e5ff4ada7f11a3567409c60da05e47bcf7782b407ceccf67883a935dd",
+     "tiff": "d11dbd2f9c7961aa10aa3a0e18ebd905afd4f6a658efdcf948d004edf91e1d67",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "3f61485503a00265ffd06a308ba540d06c4664fd5e3c734109a95a471bdffd37",
+     "tiff": "8561b8b0e48a8c50a937a15279d8ec5447fd82ba9f1d0e5279a1f3b9905ebf16",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "ae4f3b7f7417824efcae8e034b7df29a1665a2bbc01f93eb6ae726715037fcd3",
+     "tiff": "666d9af80697fd3204ad701819854b683fd95ff1f4a89cf464ce34d978843696",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "synth_noise",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "f08a1f3b62716798718572da8d5f59e2e1e99a44c81733e3bf5ddb6042734182",
+     "tiff": "615ca20ea4a88597239a7d35d9e66a52fe07e3744de64b63fc2c33042b6cd18c",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "f867b6bdb5d909fe1763437511de9766367698ede09a00d26fd97077cb9350f9",
+     "tiff": "a26bc11c142e4c18b9395cb9666cb70dacbb74bb7fa6341da720e33ee4cd660e",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__boost": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "boost",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "0a44646830dd84258a3217b1c15aa540585e080e3651bd28e2118995237f6fcc",
+     "tiff": "01ac0154c0b6bed1870d34a6aa020ac5f458a1041aa98fa63afa69192a8917d9",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "a1fbac0d687823149b6349ce256aa57ddc8d98fca4f582af923ab9443f5255bd",
+     "tiff": "572d74cbe76b1798d36896bd65c58d0f2e26ee51c6309dc9394f8034ec58e820",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "aabc62ed30665e5b24777589a447b1eb13d9c9f0b948e02a3dc3b72adaceb318",
+     "tiff": "4142e40d9b833768b9e387a6dbdaf19221279a14bec4c9e556a9ad8f6cc25761",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__colour": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "colour",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "ffa06a04d5264acd70297f201c229e11e6be379e31094635f6e271ef706a962e",
+     "tiff": "3b18b9ae0b10926e0dcd25f417f6db68631a7b174998bd3d28ec28bad0dc8517",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "4f3babc0436f76e7818f5aed47cecb402032504994d7adb270f9b880b3a38bbc",
+     "tiff": "e6bb52c201fcabc176d1960fb262009f8da064eaf1d1070bacb8e7977ea06fa5",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "4a6a248ab7d44f6b8a3100ae5e821c106b5c8190020d967ca296fe57e7ee43b4",
+     "tiff": "415cd9df3ad5e605e2d2ad98ee32c8f6d228670cbc9fb5f6518a0b11739f557c",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "dfff0e1672e235cf967b2b81117d4739bdbf7489c0b33ea521b7397746fa2d9b",
+     "tiff": "d40058f655c4cbcfd1824f8410113f1e4e0086f64b6179874399d28a6d395d54",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "67bc481d639a6640e263df23a577791594e8d07d31da4db8ede2aa26fd05fab8",
+     "tiff": "03c85380cd4e4d08cc3f082a3c9b8bbd24c5fbfc2b0f67ecd3ced5ad96b59048",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "2f3c20eebe3ee5876e06cde63ac2d182bde01e4681f7307d05bc004edda9c6c9",
+     "tiff": "bc88e32f14f0fdebad6acb9dafd653b1e51924c021efc9f575ddcb7468bf1cfc",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "1e0ffe46e4ac669181df43e75784084459c2806d16c7498e1b6bdf1bab83084d",
+     "tiff": "9ad21f31dcfe60836b19866d38c9e16b27e5d1c24b2c2487183310fb24b79d70",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "814ef93efbdf4a5ce68f4f3688bf05797fb7b7ed6eac585bb2b29960857aa07b",
+     "tiff": "be000aa0c450d35576a28e14def1b6c9ab39ae0f6e993b4c63f947aaa8c952eb",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "c5e3ae52cf60d227447fa675e83a8c5098db52850365f4fc7ecf289668e717aa",
+     "tiff": "9064afeac6ad8c77ce99c0ffdaed52ce8c0d68df89af7fb08f6fb20b2adc9d57",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__diff_bpm": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_bpm",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "24deafbb4f5c1d4483c4c3880a4d3efcad2ebcff208a94235d3214d1d69b4eb1",
+     "tiff": "ec744c37cb71229efbeb2d55f36fac0a4083b9e16f0d2b5639f8c791712d2df9",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "ef40d14d18791dacad1060365f5223c176f6f84181864c3f788f23b82b74ce3e",
+     "tiff": "e6df292260fc42d5f307133a98f8eb7d0f4d4c49f7ff8bf762ed50598e30ccc7",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "04ff08cc5541062401d0f6a2fb172eef4a6bfdfd449d06ac61fefb6ffaf8b7fb",
+     "tiff": "00e61373c46c274f3ec70447b0df84ec71dae0f659d02b34e30dc9b96b9719d9",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__diff_cinebloom": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_cinebloom",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "dbee2fab4384276b0e2f9654ece7e6e8f28a039141bbeb6fee57119fead41024",
+     "tiff": "c4276eac7c424fc85d8e23175280ff36599862e1091384f1dee584c1dbaf141d",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "1f70693064d842fc672e4b7da8203879d0c125fedac0f7153abd8e313879d099",
+     "tiff": "89b0f81de42ee54470a1c4a47e697208ee0f2406f79de7f25d7ad2960204f281",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "819609c415446801cf4dcf924216570b0399d90a9f1a1087a2e32d953d02b718",
+     "tiff": "fe701983878236d51764bfad273225dfe4299389fff6b7f0f4477e1162833185",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__diff_enlarger": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_enlarger",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "d7636f157f186003885d40cdef3fcd306fa49f4469cb303b51187dfb83377bec",
+     "tiff": "7fa0eaaa496e2e8c47037db6316a3d9d17997829a7cc9a207d715660a6db33fe",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "bf62562100870ded90f09525edb4159f24445bec5c3baf890b60484dff9b8a57",
+     "tiff": "755963ceb74a7969b4ebc72b9922d6910edf135eda76d4036b04d411fcef4acb",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "656f513d48c41186c5ce9b14ee5ed3f793837cb5fbb45c69aab52d1ee902ee03",
+     "tiff": "08506ebfa11dad4529682df5a06f1832da0b333dc7f1140d0c6f2fe57ec30970",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__diff_glimmer": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "diff_glimmer",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "544fe07488179c1d656130810abca6e7a9fc2d3673e9785a8391043db5388805",
+     "tiff": "b27ac794861f690c0e0796f1536c3404cdf82f19b6a88d7ca0161b6b50d4d42d",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "b68a2e521a9dda950a02531296cc81fad81052c9922e9fdfc95a3009fbd321bb",
+     "tiff": "1b9f38ed54b4644a67c39a02289bfca763c33b0b893f754cffbafa0c87996694",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "1e229c627e381679409b800b72dd028820436382482286aa29c4e77e4eb6b236",
+     "tiff": "66764de2b425c9e955c43ba4e743cb6a7d18c1c842dbd4d4e673175cf03ecb66",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__dir_wide": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "dir_wide",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "266fad97d0129797e552069a4ff9738223443ca6698e02b2a91627bf6810426d",
+     "tiff": "596c3134b123816b44c9274be2320603f2335c6ff67e3ebbcd66e4ebcc010dc5",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "48e91057c1c01a653945432a54646934229a4ef2153441e17ea8ab755c8166fa",
+     "tiff": "3792b83e9331f8863c094e1308a0701b217fd2a2a7d74b8e8e64ef7607d68742",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "cdd7d97acf723d15b3e287b1f4c3cc1d62cd87918ea07d2b4b5bca4c2d8d31a4",
+     "tiff": "9d99ffe38f45983a16209290b776fad0b00ff6e194c54ec3031f2abd079da814",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__grain_off": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_off",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "ffa06a04d5264acd70297f201c229e11e6be379e31094635f6e271ef706a962e",
+     "tiff": "3b18b9ae0b10926e0dcd25f417f6db68631a7b174998bd3d28ec28bad0dc8517",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "4f3babc0436f76e7818f5aed47cecb402032504994d7adb270f9b880b3a38bbc",
+     "tiff": "e6bb52c201fcabc176d1960fb262009f8da064eaf1d1070bacb8e7977ea06fa5",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "4a6a248ab7d44f6b8a3100ae5e821c106b5c8190020d967ca296fe57e7ee43b4",
+     "tiff": "415cd9df3ad5e605e2d2ad98ee32c8f6d228670cbc9fb5f6518a0b11739f557c",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__grain_off_coarse": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_off_coarse",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "ffa06a04d5264acd70297f201c229e11e6be379e31094635f6e271ef706a962e",
+     "tiff": "3b18b9ae0b10926e0dcd25f417f6db68631a7b174998bd3d28ec28bad0dc8517",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "4f3babc0436f76e7818f5aed47cecb402032504994d7adb270f9b880b3a38bbc",
+     "tiff": "e6bb52c201fcabc176d1960fb262009f8da064eaf1d1070bacb8e7977ea06fa5",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "4a6a248ab7d44f6b8a3100ae5e821c106b5c8190020d967ca296fe57e7ee43b4",
+     "tiff": "415cd9df3ad5e605e2d2ad98ee32c8f6d228670cbc9fb5f6518a0b11739f557c",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__grain_on": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_on",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "8ac04b8f6e040510834ebc366a4974c3742583a3495bf36cbca8410283341ec7",
+     "tiff": "9d7e0bb61c57258298928f6d381fe2e606ae01136d89de13412e2ca1949d10fb",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "68e148192fc3247ebe493cb2e20437606a3031b16d64a1b94973939753f8d48a",
+     "tiff": "030ef983af5bb35c1e016ed695ae56fc355b24a4ff7978fe9ae1e52194e42525",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "b99d2aac338a88d962c5351127e3215120154877c7f730a5a269d01ea1dfdb0c",
+     "tiff": "36774a106428fe351fa4b38b09636eb63363563806f346cf3a75cb99f0f91e4e",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__grain_on_coarse": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "grain_on_coarse",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "aa435c281bf564b8fb06de4768f1c39a1b100841841e1a79dab86285efbfd569",
+     "tiff": "4df5aec85550476b83b2a2d4e7b989659f256497d33bc0a2a9cf4a32654b94dc",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "13a1a6d0e8b02b2744c1fc543c7c8dd08ca8b0454585bdea41ec746b03acf088",
+     "tiff": "0185dd5f4adaa156814bed5703a19ed012a58aa5d0852687d18a786de8cd98b2",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "49db389c08ccb035cf291dc0ae59cc7baf77e40235665cc3e0d3229a110f2d7a",
+     "tiff": "6470ecaf0ea3886b3a03053de8f24238f689206787d6f05e9c8eed6ef294c258",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__halation_big": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "halation_big",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "24c84b11a0c43c9aeeb7480df77d6c7d98c75e51139eaea288c597f953ddb571",
+     "tiff": "f6d04accef80441dfe3cf312e3c924237174ffbf12f881b5c08abccac81b9ac6",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "58a265bfe8dd73c360ec6657ef6ad0b6d6098a81b774a20e314cfd7c91a32ea6",
+     "tiff": "fd6c86489f16e297573bcb7d26c0454b766f2c281e912c3af1d6e4e9c31a092b",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "9eaedf2e126489a1aca36700ee98832e55ff1b57977bfc362e5d45955a99b288",
+     "tiff": "95130ce59d342713d9e1182cd13cef61454a6c804002064c37a5be5a2716a4ad",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__lens_cam_large": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_cam_large",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "feee053407c3b679ad3dbe7462eadd4e3e7fb85dce68781d1011aaaa87825a89",
+     "tiff": "11fd2e4c7f7b74867086c012a891f143e80219fc55c47d2c6efc74c072d2050b",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "dfb22b83ed5acdf4e66a7a04dbe8c2f94d5222c4f4941fc5d32fb9046986409f",
+     "tiff": "1c9f55f9801cdfa12d8c2cd58b0dba2fa7e1c241e7e6c7b7f203be9e7f54dca7",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "d2e1aeef357164b181154925cd25b44805eaa1ddd8a1df6d15dbf870824b715d",
+     "tiff": "339ded466c2082c572de424d52b3b1258a5ad503e994b4983e5c3d5c166490ab",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__lens_cam_small": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_cam_small",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "4d8d0f0cca4e7e90420e9d085e76b23786d3b278f03d0aed4aaf2fa2c6f5a46a",
+     "tiff": "c38889ff5900aa6b9ddc8b54a49980c4e488eb06d7b9379394a98dd08f5c907c",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "85e25d2e61f6be0358b95585f62c81ffd57d88184a69fdbbec6fd1b5928cb2de",
+     "tiff": "cd636f716d63a01691d0ae729411b366f447590713ca8c584fb30be7e61f3ebf",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "6d8aa726ef75ac9456c714dcf7f0d052b9bb5b4f13758fa5bff303898521f9be",
+     "tiff": "7ab6998d241f1bf96351262bf6beedaea4ba181f4f62d5566d12793812bfbf7f",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__lens_scan_large": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_scan_large",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "f7abef677a0b0dfd5609130ce67a814f36152388f5054657336dfdc2e497f6f9",
+     "tiff": "8cfacff2a203d16797a9cbda02a7e21758c7a3d030bf605153c8b5c152b8d379",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "5dcee18d53261396ac9678cb00b5080528e9550da2c9acbce9775fa838951e47",
+     "tiff": "306a6f6ffe62873b210c7df367881d5cd88e4602d5f174b8fa71fbf37c310cd0",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "b0bf240b2199d7162acb16ad6e462a305f11ca3d31508ccc5e7aa2aeee544bf9",
+     "tiff": "0e0373a17733c87c8e65cbc9655dcbd7ef0c1973cc9df67c2ec303e3ebf43b0a",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__lens_scan_small": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "lens_scan_small",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "538e156c530f682395262939850e417f4f5c17f86babb3af12f58040976c0b9c",
+     "tiff": "fb52c9b671c979079477d1e8e9886a9e7f227b453a0ed6f6e83f3cf8ef73c704",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "46567f4732fc144fc8c97456d8d5ce11e67d684ca41616325ad9bccb340902d0",
+     "tiff": "0545978cb54825faaca65b2437863305f10d0363d177d24b8d6bb7c5dea77af3",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "aec968d0b7b8bddd2b84dcf6014b0a25c3575d5983577fe31f7be2f63dc055ac",
+     "tiff": "6f3ab798ea2c1bb2e7e8573d21e7f56d18ca5f9417daccb0cce81fca0cf94610",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__morph": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "morph",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "80ca2a423fccd3bd24c4c4479e597bc81593c6645e3fffb4a1a86382bacb889d",
+     "tiff": "2ce96a28cc22a5ac103682b4d71bc099896a783c6928c1d7aabdff0dcc51370f",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "a2196f2c4f0ffe43c892578c544b30484bb7def3d1d6ab393f08cf9b5c2b01fa",
+     "tiff": "ecd9ef043690daad4c767017792ea040f8a728a9b2c1aa95ea543bd8e90ec334",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "02260e51dd05c7362b987dd5811e7f992aed8254adc737f3e5a7fc1ebbc18886",
+     "tiff": "d9c073c91ee6549683c23c990b6168201b3cd6d365c1823b3d9a1335049fffed",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__preflash": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "preflash",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "85d64edea755a9760437fbc0547fae885818f054981478ded0a06a64f9932e40",
+     "tiff": "cbf08b63110ee15fa921306efbeabce9fab0ba2cc4ebeb11a13caa0063d31663",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "ba587c9ac1965c4d6edcacd165260150d01a7a022004d2a6ad887cc2357be3a9",
+     "tiff": "6582a0704c18362bf054696676319d3f759f82afeb5f035605e3976d78b64b23",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "be114b2b1b183110268b2f6c03edfa1ae4ac3fde30df886a91411ce5d63e4a70",
+     "tiff": "df138e1de2392dfb2ced76914c1cd44c6a6f31ebf1f1952f72bb3533c80b8cb1",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__unsharp_iir": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "unsharp_iir",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "4015378867bb4c32c93c8c1d3b651f032e7bc04a8321487134f522c65b6473f0",
+     "tiff": "670ebcee364ba1b2cee8ca568ae71c1c05000db84840e66f32d1bdafd78941b6",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "bd8078e96ea0060d0eee3808d7fff86116d10d86a7af5ab2cafb72236eccf6ca",
+     "tiff": "b7f2de0bed517a60bbe9e842ce3831062052c5f709a6fd622d511a0686c12ce3",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "a0e1406fa0b2b377761bbfd3783c4192329b69d91baa3b49032f1274d2d63b76",
+     "tiff": "d53c866423a8cee640ec3b2f28cebc7388020cefe4f5295fe84b69efc7f0582f",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_portra_400__kodak_portra_endura__unsharp_strong": {
+   "input": "synth_noise",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "unsharp_strong",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "f2306857b7205547d99319480eea3f6cb97d7f9680538710def4a5d76a7c943d",
+     "tiff": "a2b47773bc03311c830f76f0de4435b0c4a1d8edd4ab3bdfb47974132adbe2c8",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "e0fcebdc7220a295b062ad6505fc60b2d8370770ffaee0f9fc344e66be5d8d02",
+     "tiff": "eea0ad57aadbfe859fe61f9a00b9421a791ec8d928eb009be3d5deed2a7f6305",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "f8bbfe9e83e68b0deb0d0579371d7072cd8c923cdaa27dd66a1cd7e93c73ddd4",
+     "tiff": "68f3c1d6642dad5ba3a727ed8e3fc1a642b6dfd56e583e76a119bf5945165d62",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_trix__scan__default": {
+   "input": "synth_noise",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "da42c09d5345ba8725923c3847cde1e17816c4f168b77bf0b4e14ba04c0afc40",
+     "tiff": "77ef28250585a419d6547340d727adf452e1b0cf07a55f43f7ad60ee2b8a89c3",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "0aa5330741d4b4dc543bebc3dad45934b51f39856f7798b36bff6d1d5acec65a",
+     "tiff": "da88961eb39712ff3ebd23dd2a3d88d922239d6efa7830b72aebeef2b77133de",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "59f148cfe899211c570fdcfb5b06f37e2944895851b41e715560f3248917a1fe",
+     "tiff": "cadf6738cbf0fa523abd3accda377a749ab30be03e62e8d5585a5c1dca205a54",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_trix__scan__det": {
+   "input": "synth_noise",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "31ba37084d620ce4e21cb55109a9a6777590cfd2cb0d72ac68c6d297dce5537e",
+     "tiff": "622f5ab3b0412c92bdade2fab79dd53ebcc135bd9fb4daf361f3f351f59032f2",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "8e4c7f5108b9e304e4041e086a3acbda0e76b22458d6eb178e5007bbaebf98e9",
+     "tiff": "78b3ed8e706627a081c0a640069d506ea7e365d8db28bec24744b027aef4d0d0",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_vision3_500t__kodak_2383__default": {
+   "input": "synth_noise",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "51c7acd6ab3b7818ac66fb9087899e38458f8d408d1a5840c6d97069f50f086e",
+     "tiff": "4ad5e50cc06054bf5ee101d71296d214624f37578477f404f2c17d129cda661c",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "57846e3e8f9be1bb361b4ff916ba1a3ad480f02675a2291d4b3ec9290165699a",
+     "tiff": "ad7e16f093e43f4517812d7d40dce2ff962ead7ad240d0d7cfdf84ed54ca2e16",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "a38d2081d35998fa56945ba948c24df084fd519b4dc2c8c62d10530e9c23e7a9",
+     "tiff": "c4f07b0f45a7e4cad3e90f27530cb8c7b83e424d7a4a940c46072bd53001b018",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_noise__kodak_vision3_500t__kodak_2383__det": {
+   "input": "synth_noise",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "b93e5da899bc508d06d0116676e3fb00d33fbf74f7b26a9fd9a06285d78ef58c",
+     "tiff": "e41963c8f3187c75efc36cbde536f90d4614d0e531c44c66976ba0d7dd3f27ac",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "2638a3c9de2ffee27043f058efc2d3be5068f428a11305b8771bec9f537e712e",
+     "tiff": "297c4d2d7e19e16224c32a4b368b085f39ae51ccd9f7c0b37cfc36245adec530",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__default": {
+   "input": "synth_ramp",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "66589186ecf3850df11f51b35558235bf98b9f70a289f656fb423709bc14d009",
+     "tiff": "b5de6b4c468e8cdb51fda46a1f55492b0cf2bffb7e16836bb5c12669f454db29",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "50ce0506738dba74fbf1850fa14427b35aa837c8a12b6bd080ce3ccd0258f35c",
+     "tiff": "9db0c1dae1db207294e55a91ddc12dd0b8bc44b6225fda3bae6303a72c80a118",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "1c90699165c68ccda6ab717264ed572e868c666f39588d66155793b06be46f0a",
+     "tiff": "bb2198fccbc79ea77d47c2a151489170e6f5f3d71682f2ca3321405f1ccbf86c",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__fujifilm_pro_400h__fujifilm_crystal_archive_typeii__det": {
+   "input": "synth_ramp",
+   "film": "fujifilm_pro_400h",
+   "paper": "fujifilm_crystal_archive_typeii",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "8a3012c7f40b6339347de77bc440ed08a245b4533302d39ee5341d6b3fc5ebce",
+     "tiff": "efeaf177db66e4cf0a5b6921713c1fa65cad38d937aaa13be3ee4f2e5499811d",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "7f8a707b48cbf531a6e3635525f26ea3bfe74cdb6bbdc310d486618389f2dd50",
+     "tiff": "ab7ee9424fd4f2454563fa5fe14c50411b08a9c5981c5d990ba58f78666585fb",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__fujifilm_velvia_100__scan__default": {
+   "input": "synth_ramp",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "05aa60f129faa221c356a7fe8a3f8c07e870cc1b9b0e073ccb2b032d96de511c",
+     "tiff": "ccf0df4958c60a94c096e611be425906a431fd698af9478cf1b19344d61a842b",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "c06d8fda09c86b8efae4020e81e936a5d87a63388a1b59f1076ce326252e0038",
+     "tiff": "8b4c93d11ca548c799b8eaaab2ff75522d04bcd4d08da906cd7962db82253952",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "978c6b4408bf84bde3613a04cf3fc37b7cc6dd17bf0655ba2d20a377a5b38a1b",
+     "tiff": "b2e413f99a41dfff5c320c3d63428234588647a857209d1c72db99565f5246f5",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__fujifilm_velvia_100__scan__det": {
+   "input": "synth_ramp",
+   "film": "fujifilm_velvia_100",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "fe2daf8e4a2ba2a48ff3a303689a011f60e4b8d74755041221b504650a148f34",
+     "tiff": "c979c0ff2f84d8e67d5aebd1e4732b6d203017c4e35ae7e9892e4a62ebc6c08e",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "c9f58193fbccb841fe5eadb637171ffe50e4f21df371708f231c82b047c30999",
+     "tiff": "0430272c10cbf3ff755d388f592dc7a76d8d50b6475c131f3c8eb27254af9f36",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_doublex__kodak_2302__default": {
+   "input": "synth_ramp",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "85480181f821f9cc38ec971272eb7c36be61982b4fd6eb214c0abcf43e981ca3",
+     "tiff": "58012173525bec982f8cd704f32e5d807dd6ffba1a77b26aa2ebbc9d3a1671df",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "227fdd29c6874dbde249daebdb1a5d7dd57f01af6f74a066fcfe5c9759a61868",
+     "tiff": "0686c78aba00c15408d304270bdca273ee337ade4945138a29be391958106364",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "42ae7864da6a1a0fde082659d35bda9a977adc3a971ac42bc26907c513f09c7d",
+     "tiff": "ddad27f76b1dec3b622158536e579fc6ea4cb7d676d41836cde0855098113010",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_doublex__kodak_2302__det": {
+   "input": "synth_ramp",
+   "film": "kodak_doublex",
+   "paper": "kodak_2302",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "940012610d5337250c97131c8ea9db725f0042fd9b73ca3eb15c1df39bbe7c97",
+     "tiff": "04829ba66d2c6abbffb4aa49365626580bece765f25e65ef0aedb99613f3b0e0",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "9b49a4ca354049e9c1392644cfcdae41fb373af094cc6d475597a0258e8d934e",
+     "tiff": "2b03cc6d21d89720ff917427758437ca565dc6296948b79dcaaf82f796fc3231",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_gold_200__kodak_portra_endura__default": {
+   "input": "synth_ramp",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "3a6f38d656c41da68156411affb6647ffe4342e8e0b94987ed2a5e927704fe36",
+     "tiff": "56deee94d7c5024bbcf5996c0a649b47e3eaced1105ddf019ed6b6a597867dde",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "517faa9a5dc0650ed48f505efbaa5e2327011e0de43e8f36edc12d39b3eaeb71",
+     "tiff": "741e85b685e362519c9f34f8989537ab929d9cfe4e1c69c918ae8f75350126ea",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "c21c335cd44bada25a92da7ff3f47cd34a6d41cfdf9d697a75538edb5b034a9f",
+     "tiff": "82d23c788e1be2f0500918f231c4eacc02129472823010a8d35140c682d8752a",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_gold_200__kodak_portra_endura__det": {
+   "input": "synth_ramp",
+   "film": "kodak_gold_200",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "470ba71c31e70b6911ac7e7010ee566d26cb52ccd39ebe6400e99abc6737b34e",
+     "tiff": "abb601d033595b73bcc1bbe7ebc378deda1e0f00670a9c289658b25761adac87",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "c7b6f2e0632051fa82a8db4e54d5119416548c690925afec33c36581e52d9293",
+     "tiff": "202767c0fc403a678629064d68841e4f729b87751c2ea6623e0f1afff704d2cf",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_portra_400__kodak_portra_endura__default": {
+   "input": "synth_ramp",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "556f386cf73a274905a176d153193457261dc29d82555ef037f2599718dbfb6d",
+     "tiff": "b23b7c3f1d09ea116562725e50d6aaba4bf6e430b62471794bb90c15d58b54b2",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "c573f1962a74c0af29b41119cc64fe38cd35df0f5af055c57252235d43bada1d",
+     "tiff": "d0adc3c8dde0080edb0c523827b85aebcb0dff1e38415d142e863711dfc8f78e",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "645561ac7145b19d8e9b13718e4d29907d051157f47f2db58049c447ecd89332",
+     "tiff": "285b1020d8664eb66bfef035badf02bdbd2d7bf290b972a6c303c23c08bd96ac",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_portra_400__kodak_portra_endura__det": {
+   "input": "synth_ramp",
+   "film": "kodak_portra_400",
+   "paper": "kodak_portra_endura",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "60d87a4e04099bb3101fd2e1d5033caa95f8802e2d6c0a49e93a8819cceaec9a",
+     "tiff": "087a76843b75f2551a0f6b5e24b94ab639f033471831f957dc57ce939cf27697",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "3b9df0910678466b6388b576145b9e99a55fa910fcad9d0f16a2be48dfdfb92e",
+     "tiff": "b8c55e4ab7791319711e2fdd39fcd234c36ad91a6326500e38dfc077179ad733",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_trix__scan__default": {
+   "input": "synth_ramp",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "361d3933fdbd4a1aea6bbad4d5a173b353d400856caade620699a5cec48d52cd",
+     "tiff": "097c7b7138f658e1e385b1acea9e09997c044748f4fd8f1c0a37f42bb2b946f3",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "d1a4b3186980856654df2f6d67eece765f67d023373b4278af85f864f19acb20",
+     "tiff": "a03737bffc6689727a36113a21a24803c5775122359479eb93cdbd0d4e1f328d",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "5288bd70d107b73ed43efa9ad09751cbfe593dcbe1e1116b4676269fca19ba35",
+     "tiff": "c02f1f7309a101b40aa2da39d3ccef4f594bf18aae9b540275bf95dabb27a424",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_trix__scan__det": {
+   "input": "synth_ramp",
+   "film": "kodak_trix",
+   "paper": "scan",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "f004d232e79c7a73f33661514a7907456c779d9feb5075c1c67ade1a63303fee",
+     "tiff": "51105584fee463a95cb03830355085ea20db17b55a179331ea1f4aa769a42598",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "faaf6522e27fcc4e66ca844e47ec4ba9b3096eab54e84f9c9eb34d5250d32312",
+     "tiff": "0e52562814eb978dbd31b9ef5289a685b19b4e545656a8e7495fd0356e86c1a3",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_vision3_500t__kodak_2383__default": {
+   "input": "synth_ramp",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "default",
+   "layout": null,
+   "grain": true,
+   "engines": {
+    "f64": {
+     "f64": "e8faa07d52a4102883bf2c8fb71dbb4200dab09dcbf3e35053b0208e536dd892",
+     "tiff": "4e47dd36e8757465adf64001b6ecdd188839adfd70b258b72d20260b58b1758c",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "f32cpu": {
+     "f64": "7bc9b422ce57a212d49e0e5f80082850e3f7c1c22f78321d4b0336bfc239576b",
+     "tiff": "f8a18104223aae8adeb7eefdac9eba4bed0cec51363bbfaef8574880dc94ed48",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "15142cf3e7088dbcb29ca0757859e9502b901f6b318106dff0278dcd3bb6bc63",
+     "tiff": "1b4b0dad6c0386c694a4e4b32ba9f3b9834e6e9810b83eefa1c7c76a3047cb67",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  },
+  "synth_ramp__kodak_vision3_500t__kodak_2383__det": {
+   "input": "synth_ramp",
+   "film": "kodak_vision3_500t",
+   "paper": "kodak_2383",
+   "preset": "det",
+   "layout": null,
+   "grain": false,
+   "engines": {
+    "f64": {
+     "f64": "77647281c86753ad014d1b71198e75540406ec175c6552d507f07c96bc149cac",
+     "tiff": "1c58bc79c72498332d1c984ca70c3b3a21cf6fa7b66bddb40d1dea64d711f800",
+     "size": [
+      768,
+      512
+     ]
+    },
+    "gpu": {
+     "f64": "4abd79771691f9c784c2fe83bd38c12cb77e054d907ffdbf29de9487a7d9a785",
+     "tiff": "ff45718e3df1643af1f46d2055ddb79aadfba0fbd9db8de914648632fded9788",
+     "size": [
+      768,
+      512
+     ],
+     "adapter": "NVIDIA GeForce GTX 1660 SUPER",
+     "gpu_backend": "Vulkan",
+     "resident": true
+    }
+   }
+  }
+ }
+}
